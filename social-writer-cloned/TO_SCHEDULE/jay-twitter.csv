@@ -1,0 +1,362 @@
+Text,Date,Link
+"GitHub: 5.25x markup for SCIM.
+HubSpot: 4x.
+Figma: 3.4x.
+The feature costs vendors almost nothing to provide.
+The price difference is pure extraction.",2026-01-20 08:00,
+"We built a database of 552 SaaS apps and their SCIM support.
+What tier you need. What actually works. What the catches are.
+Here's what we found:
+
+---
+
+55% have no SCIM at any price.
+QuickBooks. ADP. Gusto. FreshBooks.
+There's no tier to upgrade to. Your only option has been manual.
+
+---
+
+43% have SCIM but lock it behind enterprise.
+GitHub: 5.25x markup
+Figma: 3.4x markup
+HubSpot: 4.0x markup
+That's not ""enterprise features."" That's ransom economics.
+
+---
+
+The apps that just include SCIM on base tier?
+8 total. Out of 552.
+1.3%.
+
+---
+
+Your IdP handles 70% of your stack.
+The other 30% is where IT teams burn nights and weekends.
+That's why we built @stitchflowHQ - SCIM-level provisioning for apps that don't have it. Less than $5K/app/year.",2026-01-20 12:30,
+"The SSO Tax is dying because buyers pushed back.
+The SCIM Tax is worse - and invisible - because only IT feels the pain.
+End-users notice login friction. They don't notice offboarding friction.",2026-01-21 08:00,
+"Slack Enterprise Grid is a one-way street.
+Once you upgrade, you can never downgrade.
+That's not a tier. That's a trap.",2026-01-21 12:30,
+"Vendors exploit an asymmetry:
+SSO affects login convenience (end-users notice).
+SCIM affects security (only IT notices).
+That's why they gate SCIM harder.",2026-01-22 08:00,
+"295 identity gaps per organization.
+That's the average across our customers before we start working with them.
+With Okta or Entra fully deployed.
+Your IdP handles authentication. It doesn't handle the apps that won't connect to it.",2026-01-22 12:30,
+"SCIM isn't technically difficult. It's been an open standard since 2011.
+Vendors withhold it because it's profitable.",2026-01-23 08:00,
+"""We built an entire internal tool just to track who has Figma access. That's how broken their identity story is.""
+— Platform Engineer, Reddit
+This isn't one person. This is the pattern.",2026-01-23 12:30,
+"""Ransom economics"" - holding your security posture hostage until you pay.
+That's not a bug in the SaaS ecosystem. It's the business model.",2026-01-24 08:00,
+"$12K per app per year.
+That's the real cost of manual provisioning:
+• 101 hours IT time
+• 7-15 orphaned accounts
+• 10-12 unused licenses
+We measured it across 27 organizations and 1000s of apps. This isn't a guess.",2026-01-24 12:30,
+"Vendors land cheap, expand usage across the company, lock in adoption.
+Then monetize by gating security behind enterprise pricing.
+The SCIM Tax is phase three.",2026-01-25 08:00,
+"Atlassian Jira requires a separate Guard subscription on top of your license.
+33% cost increase just for provisioning.
+That's not a feature. That's a tax.",2026-01-25 12:30,
+"Vendors aren't ignoring the provisioning problem.
+They're monetizing it.",2026-01-26 08:00,
+"QuickBooks has no SCIM.
+ADP has no SCIM.
+Gusto, FreshBooks, Bill.com - no SCIM.
+The apps handling your company's finances require manual user management.
+Here's how we solve it:
+
+---
+
+Your IdP sends us a deprovisioning signal.
+We log into QuickBooks through browser automation - the same admin console you'd use.
+We remove the user. We confirm it worked. We report back to your IdP.
+
+---
+
+The app doesn't know whether a human clicked or we clicked.
+It just sees the admin action.
+
+---
+
+This works for any app with an admin console.
+No API required. No SCIM required.
+We're doing what you'd do, just automated and monitored 24/7.
+
+---
+
+Less than $5K per app per year.
+We build it. We maintain it. When something breaks at 2 AM, we fix it.
+That's @stitchflowHQ.",2026-01-26 12:30,
+"Salesforce costs more to manage manually ($26K/year) than many apps cost to license.
+The management cost exceeds the software cost.",2026-01-27 08:00,
+"""We'll build browser automation ourselves.""
+That's how IT teams waste 40+ engineering days.
+Then spend forever maintaining it when UIs change.
+Some problems aren't worth solving internally.",2026-01-27 12:30,
+"Freshservice consumes 233 IT hours per year for manual provisioning.
+That's nearly 6 weeks of full-time work. For one app.",2026-01-28 08:00,
+"Browser automation breaks. UIs change. CAPTCHAs appear.
+When our automation hits something unexpected, it halts immediately.
+Within 15 minutes, an engineer is fixing it.
+That's how we guarantee 99.5% uptime on something inherently brittle.",2026-01-28 12:30,
+"""You're not architecting systems. You're a human API, bridging the gap between HR and vendors who refuse to build proper integrations.""",2026-01-29 08:00,
+"Stitchflow uses deterministic automation. Not AI.
+""This looks like a delete button"" is not acceptable for removing user accounts.
+We use pre-validated logic. If something unexpected happens, we halt and a human fixes it.",2026-01-29 12:30,
+"Manual provisioning isn't free. It's $12K per app per year in hidden costs.
+You're already paying for automation. You're just not getting it.",2026-01-30 08:00,
+"Your IdP dashboard shows everything connected.
+Reality: 30% of your apps where your team logs in manually, hopes they remember everyone who left, and prays the auditors don't ask too many questions.",2026-01-30 12:30,
+"A company with 16 apps outside SCIM dedicates nearly 1 FTE to manual user management.
+A full-time employee doing data entry.",2026-01-31 08:00,
+"70% of your apps: Okta handles it.
+30% of your apps: Finance tools, vertical software, legacy systems, popular tools you can't afford to upgrade for SCIM.
+That 30% is where we operate.",2026-01-31 12:30,
+"""You bought Okta. What didn't disappear was the manual work.""
+SSO works. Provisioning doesn't.",2026-02-01 08:00,
+"422 identity gaps.
+That's the average across our Okta customers.
+Not because Okta failed - because Okta only governs what's connected to it.
+
+---
+
+100 employees, 8 apps outside Okta: $267K impact.
+8,000 employees, 12 apps outside Okta: $849K impact.
+Headcount doesn't predict cost. Which apps are disconnected does.
+
+---
+
+55% of apps have no SCIM at any price.
+43% lock it behind enterprise.
+Only 7 apps (1.3%) include SCIM on base tier.
+Okta sends the signal. 98.7% of apps can't receive it.
+
+---
+
+This isn't a failure of Okta. It's a gap in the SaaS ecosystem.
+@stitchflowHQ extends Okta's lifecycle signals into apps that don't support SCIM.
+Less than $5K per app.",2026-02-01 12:30,
+"The promise: ""Disable in Okta, disabled everywhere.""
+The reality: 15 browser tabs and manual offboarding across apps that don't support SCIM.",2026-02-02 08:00,
+"Typeform: You can create users on first login, but you can't deprovision them.
+That's not automation. That's a security gap with a marketing name.",2026-02-02 12:30,
+"JIT provisioning solves onboarding. It doesn't solve offboarding.
+When you disable someone in Okta, JIT doesn't remove them from the app - it just prevents new logins.
+The account stays active.",2026-02-03 08:00,
+"KnowBe4: One-way sync only.
+Your IdP pushes users to KnowBe4. But completions, role changes, group updates in KnowBe4? Those don't flow back.
+You end up maintaining two sources of truth.
+Partial SCIM is worse than no SCIM - it gives you false confidence.",2026-02-03 12:30,
+"A 100-person Okta customer spent almost as much managing access as companies ten times their size.
+Okta adoption exposes the ecosystem gap. It doesn't fix it.",2026-02-04 08:00,
+"Freshservice tops our ""most expensive to manage"" list. $121K annual impact.
+Not because the software is bad. Because ITSM touches every employee, involves multiple permission levels, and has complex licensing tiers.
+IT teams assume they're managing this correctly. They often aren't.",2026-02-04 12:30,
+"Your multi-million dollar identity stack is failing 30% of the time.
+You sold the Board on instant everywhere deprovisioning.
+That promise breaks for non-SCIM apps.",2026-02-05 08:00,
+"101 hours per app per year.
+At a 500-person company.
+That's 2.5 weeks of full-time work. Per app. Every year.
+Stitchflow costs less than $5K per app. We do the 101 hours instead of your team.",2026-02-05 12:30,
+"Switching IdPs doesn't fix the SCIM gap. Okta and Entra face the same problem.
+The bottleneck is vendors refusing to support the standard.",2026-02-06 08:00,
+"""Our auditor asked how we manage [App] access. I showed them our spreadsheet. They were not impressed.""
+This quote appears 25+ times in our research. Different apps. Same pattern.",2026-02-06 12:30,
+"The apps without SCIM aren't niche tools.
+QuickBooks. Gusto. ADP. Mailchimp. Pipedrive.
+Category leaders with no provisioning automation.",2026-02-07 08:00,
+"Patterns from 27 Stitchflow customer organizations:
+
+---
+
+295 identity gaps per organization on average.
+7-19 orphaned accounts per app.
+10-12 unused licenses per app.
+101 hours of IT time per app per year.
+
+---
+
+The worst case we've seen:
+1,000-person retail company.
+43 apps without automation.
+1,008 identity gaps.
+$565,000 in unused licenses.
+8,895 IT hours per year.
+
+---
+
+Total annual exposure: $1.34 million.
+
+---
+
+These numbers are why @stitchflowHQ exists.
+Browser automation for the apps your IdP can't reach.
+Less than $5K per app per year.",2026-02-07 12:30,
+"Finance and accounting tools have an 89% SCIM gap.
+The apps managing your company's money have 2005-era identity management.",2026-02-08 08:00,
+"Wix: $36/month Business to $500/month Enterprise.
+14x jump.
+For provisioning automation.",2026-02-08 12:30,
+"Password managers - meant to secure access - have a 75% SCIM gap.
+The irony: security tools with the worst security posture.",2026-02-09 08:00,
+"Datadog: SCIM requires the Pro tier.
+At $15-23/host/month, that's $18K-30K+ annually for mid-sized teams.
+Just for provisioning.",2026-02-09 12:30,
+"HR tools know exactly when people leave. They're the source of truth for employment status.
+But Gusto, ADP, and BambooHR can't automatically revoke access.
+The systems that should trigger offboarding can't even participate in it.",2026-02-10 08:00,
+"The SCIM paywall isn't just ""upgrade to Enterprise.""
+It's layered.
+Jira: Base license + Atlassian Guard ($4/user/month). 33% increase just for provisioning.
+Notion: Business has SSO. SCIM requires Enterprise. Pricing hidden.",2026-02-10 12:30,
+"No amount of budget can buy automation that doesn't exist.
+You can't upgrade your way out of ""they never built it.""",2026-02-11 08:00,
+"Companies with Okta fully deployed - Okta as primary IdP, SSO everywhere, Workflows in use.
+Average identity gaps: 422.
+Having an IdP doesn't mean having lifecycle automation.",2026-02-11 12:30,
+"Product-led growth built a generation of tools that IT wasn't consulted on.
+Figma, Notion, Slack were optimized for individual users - not for someone managing 500 accounts.",2026-02-12 08:00,
+"Okta Workflows is great for apps with APIs.
+Handles about 70% of a typical stack.
+The other 30% - finance, vertical software, legacy systems, apps with partial SCIM, apps you can't afford to upgrade - that's where @stitchflowHQ operates.",2026-02-12 12:30,
+"Figma beat Adobe. Slack beat email. Notion became the default.
+IT wasn't in the room when these decisions happened.
+Now IT manages the consequences.",2026-02-13 08:00,
+"1 new hire + 15 apps without SCIM = 47 permission screens and 2+ hours of clicking.
+Here's what that actually looks like:
+
+---
+
+SAP alone: 340 permission flags across 12 modules, 25 minutes.
+Industry-specific CRM: 20 minutes, 47 record types.
+Finance system: 15 minutes, nested hierarchies.
+12 other apps: 60 minutes total.
+
+---
+
+By the time you're done, you've touched 15-20 different systems.
+You'll find out what you missed later when the new hire messages you asking why they can't access something.
+
+---
+
+You went into IT to build things.
+Instead, you're translating HR events into clicks across fifteen browser tabs.
+
+---
+
+@stitchflowHQ turns that 2-hour morning into a single sync from your IdP.
+Same result, no clicking.",2026-02-13 12:30,
+"PLG's original sin: building products that spread like wildfire through organizations, then making IT clean up the governance mess afterward.",2026-02-14 08:00,
+"RingCentral's SCIM fails if you don't have pre-purchased licenses sitting unused.
+So you can't actually automate provisioning. You have to manually buy licenses first, then SCIM assigns them.
+More manual than automated.",2026-02-14 12:30,
+The same apps that spread through your company without IT approval are the apps that now need IT to manage 500 users manually.,2026-02-15 08:00,
+"Malwarebytes is endpoint protection. Security software.
+No SCIM. Users get created via JIT on first login, but deprovisioning is entirely manual.
+Your endpoint security requires manual user management.",2026-02-15 12:30,
+"End-users don't notice if offboarding is manual. Sales doesn't care.
+Only IT feels the pain.
+That's why vendors can get away with it.",2026-02-16 08:00,
+"Perplexity Pro: $20/month.
+Perplexity Business (50+ users): $40/month.
+Perplexity Enterprise Max: $325/month.
+Teams under 50 who need SCIM? No option.
+You either hit 50 users or pay $3,250/year for Enterprise Max.",2026-02-16 12:30,
+"Sales tools hold the most dangerous corner of your stack:
+Recorded conversations. Prospect lists. Customer relationships. Pricing discussions.",2026-02-17 08:00,
+"Linear Business: $9.60/user/year.
+Linear Enterprise (for SCIM): ~$192-240/user/year.
+20x increase.
+And you can't see Enterprise pricing on their website - you have to call sales.",2026-02-17 12:30,
+"Sales teams turn over at 25-35% annually.
+When a rep leaves for a competitor, they only need access for one more day to export everything.",2026-02-18 08:00,
+"""Why don't you just build it?""
+Building the initial automation is a week of work.
+Maintaining it across 20+ apps is a permanent headcount allocation.
+And when it breaks at 2 AM, your team gets paged.",2026-02-18 12:30,
+"When your top performer leaves for a competitor, how fast can you revoke their access to customer lists?
+If the answer is ""manually, whenever IT gets to it,"" you have a problem.",2026-02-19 08:00,
+"""Can't we just build browser automation ourselves?""
+You can. Here's what maintaining it requires:
+
+---
+
+SAP SuccessFactors is deprecating basic auth in November 2026 - forced X.509 cert migration.
+Figma changed their billing model in March 2025.
+Palo Alto requires separate SSO configs for GlobalProtect, Prisma Access, and Admin UI.
+
+---
+
+Every app has quirks. The quirks change. Vendors update UIs without warning. Bot detection evolves. CAPTCHAs appear.
+
+---
+
+Building it is a week. Maintaining it across 20+ apps is a permanent headcount allocation.
+When it breaks at 2 AM, your team gets paged.
+
+---
+
+@stitchflowHQ tracks 552 apps. We know when things change. We have engineers on call 24/7. When something breaks, we fix it in 15 minutes.
+That's the difference between buying a tool and buying a result.",2026-02-19 12:30,
+"Snyk - a security scanning tool - has no automated user provisioning.
+A tool designed to find vulnerabilities can't automate its own access.",2026-02-20 08:00,
+"Gainsight consumes 242 hours of IT time per year.
+Six full work weeks. Managing a single app.
+Complex customer success role structures + sensitive data = careful provisioning. You go slow, double-check everything, and burn hours being careful.",2026-02-20 12:30,
+"AI coding tools have access to source code, API keys, proprietary algorithms.
+Most sensitive apps to govern. Hardest to automate.
+100% of AI coding tools paywall SCIM behind Enterprise.",2026-02-21 08:00,
+"ChatGPT is now on auditors' compliance checklists.
+The tool auditors didn't ask about last year. The one most companies provisioned ad hoc, without governance.
+Now they're asking questions.",2026-02-21 12:30,
+"""Shadow AI"" - engineers sign up with work email, use tools locally, accounts remain after they leave.
+Your IdP can't see them.",2026-02-22 08:00,
+"""We ran the numbers on upgrading to Enterprise. For what we'd pay in a year, we could hire a part-time IT person.""
+— Infrastructure Lead, IT Slack group
+That's the math IT teams are doing. And often, hiring wins.",2026-02-22 12:30,
+"The most expensive apps to manage aren't the most expensive to buy.
+Salesforce costs more to manage ($26K/year) than many tools cost to license.",2026-02-23 08:00,
+"Ahrefs Advanced: $208/month.
+Ahrefs Enterprise (for SCIM): $1,249/month.
+6x jump. $15,000/year for an SEO tool just to automate user provisioning.
+Even then, workspace owners retain email/password backdoors despite ""SSO-only mode.""",2026-02-23 12:30,
+"Headcount doesn't predict access gap costs.
+A 100-person company can cost as much to manage as a 1,000-person company.
+App mix matters, not scale.",2026-02-24 08:00,
+"Snyk: Code security.
+No SCIM.
+The tools protecting your security can't be protected by your IdP.",2026-02-24 12:30,
+"Security tools often have poor security posture.
+Password managers: 75% SCIM gap.
+Snyk (code security): No SCIM.
+Malwarebytes (endpoint): No SCIM.",2026-02-25 08:00,
+"SCIM-level provisioning for apps that don't have SCIM.
+That's what @stitchflowHQ does.
+
+---
+
+Browser automation - we log into admin consoles and do what you'd do.
+Backed by 24/7 human-in-the-loop when something unexpected happens.
+
+---
+
+We build the integration. We maintain it forever. When something breaks at 2 AM, our team fixes it, not yours.
+
+---
+
+Less than $5K per app per year. Flat pricing. Pay on delivery.
+
+---
+
+The 70% your IdP handles? Great.
+The other 30%? That's us.",2026-02-25 12:30,

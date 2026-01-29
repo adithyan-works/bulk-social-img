@@ -1,0 +1,22 @@
+{
+  "name": "stitchflow-buffer-scheduler",
+  "version": "1.0.0",
+  "description": "Schedule social media content to Buffer from markdown drafts",
+  "type": "module",
+  "main": "src/schedule.js",
+  "scripts": {
+    "schedule": "node src/schedule.js",
+    "preview": "node src/schedule.js --preview",
+    "list-profiles": "node src/list-profiles.js",
+    "export-csv": "node src/export-csv.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "node-fetch": "^3.3.2",
+    "commander": "^11.1.0",
+    "gray-matter": "^4.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

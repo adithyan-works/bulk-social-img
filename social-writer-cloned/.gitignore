@@ -1,0 +1,35 @@
+# OS files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Node.js (for Slack bot)
+node_modules/
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+*.sublime-*
+
+# Secrets
+*.pem
+*.key
+credentials.json
+token.json
+
+# Build outputs
+dist/
+build/
+
+# Temporary files
+tmp/
+temp/

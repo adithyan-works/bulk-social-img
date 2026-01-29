@@ -1,0 +1,5 @@
+.env
+archives/
+generated_images/
+.DS_Store
+**/.DS_Store

@@ -1,0 +1,163 @@
+Text,Date,Link
+"We analyzed 552 SaaS apps.
+• 55% have no SCIM at any price
+• 43% lock SCIM behind enterprise tiers
+• 1.4% include it on base tier
+For the 55% with no SCIM, Stitchflow is the only automation path.",2026-01-20 09:00,
+"The 8 apps that include SCIM on base tier:
+Ramp, 15Five, HiBob, AWS IAM Identity Center, Tableau Cloud, Netskope, Klaviyo, NinjaRMM
+For these 8, use native SCIM.
+For the other 544 apps, there's Stitchflow.",2026-01-21 09:00,
+"SCIM multipliers:
+GitHub: 5.25x
+HubSpot: 4.0x
+Figma: 3.4x
+Slack: 2.2x
+Combined SCIM Tax for a 1,000-person company: $700K+/year
+Stitchflow: <$5K per app. No enterprise upgrades.",2026-01-22 09:00,
+"Manual provisioning costs $12,000 per app per year.
+Stitchflow costs less than $5,000.
+60% cheaper than the operational cost you're already paying.",2026-01-23 09:00,
+"101 hours of IT time per app per year.
+That's 2.5 weeks of full-time work per app.
+Stitchflow gives your team those 101 hours back. Per app. Every year.",2026-01-24 09:00,
+"Highest IT hours per app:
+Gainsight: 242 hours
+Freshservice: 233 hours
+ClickUp: 217 hours
+Stitchflow automates all of them. Same <$5K pricing regardless of complexity.",2026-01-25 09:00,
+"SCIM gap by category:
+Finance: 89%
+HR/Payroll: 85%
+Sales/CRM: 78%
+The apps with your most sensitive data have the worst identity management.",2026-01-26 09:00,
+"The worst case we've seen:
+• 1,008 identity gaps
+• $565K in unused licenses
+• $1.34M total exposure
+One company. 43 apps without automation.
+This is the problem Stitchflow exists to solve.",2026-01-27 09:00,
+"Even with Okta deployed: 422 identity gaps per organization (average).
+The IdP handles 70%. The other 30% is still manual.
+70% Okta. 30% Stitchflow. 100% coverage.",2026-01-28 09:00,
+"Orphaned accounts per app:
+ADP: 52
+ClickUp: 50
+Salesforce: 23
+When someone leaves in your IdP, how long until they're removed from these apps?",2026-01-29 09:00,
+"Sales stack costs:
+Manual management: $235K/year
+Enterprise upgrades: $1.1M/year
+Stitchflow: ~$40K/year
+We automate Salesforce, HubSpot, Gong, Outreach - all without enterprise upgrades.",2026-01-30 09:00,
+"DevOps SCIM status:
+GitHub: Enterprise only
+CircleCI: None
+Snyk: None
+A security scanning tool can't automate its own user access.",2026-01-31 09:00,
+"AI coding tools: 100% paywall SCIM.
+Claude Code, Cursor, GitHub Copilot, Windsurf - all Enterprise only.
+These tools have access to your source code. And no automated offboarding.",2026-02-01 09:00,
+"Monday.com, Asana, Notion, ClickUp - all paywall SCIM behind Enterprise.
+Enterprise upgrades: $50K+/year
+Stitchflow: <$20K for all four
+Works on your current plan.",2026-02-02 09:00,
+"Figma Professional: $16/user
+Figma Organization: $55/user
+3.4x markup for SCIM.
+Stitchflow delivers Figma provisioning on your current plan. <$5K/year.",2026-02-03 09:00,
+"QuickBooks: No SAML. No SCIM. At any price.
+The most popular accounting software has 2005-era identity management.
+For apps with no SCIM, Stitchflow is the only automation path.",2026-02-04 09:00,
+"Gusto creates users automatically on first login.
+But no automated deprovisioning.
+Stitchflow adds the deprovisioning Gusto doesn't provide.",2026-02-05 09:00,
+"Notion Business: SSO included
+Notion Business: SCIM excluded
+You can authenticate. You can't provision.
+Stitchflow delivers Notion provisioning on Business tier. <$5K/year.",2026-02-06 09:00,
+"Slack Enterprise Grid: Required for SCIM.
+The catch: Once you upgrade, you can never downgrade. Ever.
+Stitchflow delivers Slack provisioning on Pro tier. No permanent lock-in.",2026-02-07 09:00,
+"GitHub: 5.25x markup for SCIM. Plus EMU migration required.
+Stitchflow delivers GitHub provisioning on Team tier.
+No Enterprise. No EMU migration. <$5K/year.",2026-02-08 09:00,
+"Provisioning Hell Index:
+SAP: 10/10 (2-4 hours per user)
+Workday: 9.5/10
+Epic: 9.2/10
+Stitchflow maps the complexity once. You assign groups in Okta.
+SAP becomes as easy as Slack.",2026-02-09 09:00,
+"Average: 295 identity gaps per organization
+Worst: 1,008 gaps
+Headcount didn't explain the difference. App mix did.",2026-02-10 09:00,
+"Average mid-market org: 16 apps lacking SCIM
+Hidden costs: $192K-$341K/year
+Stitchflow: <$80K for all 16. Less than half the cost.",2026-02-11 09:00,
+"""We ran the numbers on upgrading to Enterprise. For what we'd pay in a year, we could hire a part-time IT person.""
+This quote appears 25+ times in our research.",2026-02-12 09:00,
+"Audit prep: 4+ hours per app to compile access evidence.
+15 apps = 60+ hours per audit cycle.
+Stitchflow generates audit logs automatically. Your auditor gets a report.",2026-02-13 09:00,
+"""Our auditor asked how we manage [App] access. I showed them our spreadsheet. They were not impressed.""
+This quote appears 25+ times in our research.",2026-02-14 09:00,
+"Sales teams turn over at 25-35% annually.
+Manual offboarding = hoping someone remembers to revoke access.
+Stitchflow = automatic revocation. Same day. Every app.",2026-02-15 09:00,
+"The 15-tab morning:
+New hire. 15 apps. 47 permission screens. 2 hours of clicking.
+With Stitchflow: Added in Okta → provisioned across all 15 apps automatically.",2026-02-16 09:00,
+"Figma beat Adobe.
+Slack beat email.
+Notion became the default.
+IT wasn't in the room.
+Now IT inherits the governance problem.",2026-02-17 09:00,
+"The PLG playbook:
+1. Easy signup
+2. Viral spread
+3. Become irreplaceable
+4. Paywall provisioning
+5. Charge 3x
+SCIM is phase 4.",2026-02-18 09:00,
+"Apps that never built SCIM:
+Buffer, Basecamp, Mailchimp, Typeform
+For apps that will never have SCIM, there's Stitchflow.
+We automate what vendors chose not to build.",2026-02-19 09:00,
+"SAP: 2-4 hours per user. Thousands of authorization objects.
+Stitchflow maps the complexity once. You assign groups in Okta.
+Your SAP security specialist stops spending 4 hours per user.",2026-02-20 09:00,
+"Workday's ""activation trap"":
+Configure 50 domains. Forget one activation step. Hours of work remain dormant.
+Stitchflow handles Workday's quirks. We run the activation steps automatically.",2026-02-21 09:00,
+"Epic requires formal certification to configure security.
+Stitchflow navigates Epic's 6-layer hierarchy. You assign groups. Physicians get the right access.",2026-02-22 09:00,
+"Your IdP handles 70% of apps.
+The other 30%? That's where Stitchflow lives.
+Where your IdP stops, we start.",2026-02-23 09:00,
+"Most apps without SCIM also don't have provisioning APIs.
+Stitchflow uses resilient browser automation. We log into admin consoles. Click known buttons.
+Deterministic, not AI.",2026-02-24 09:00,
+"When something breaks - UI change, CAPTCHA, unexpected state - we halt.
+Within 15 minutes, an engineer is fixing it.
+24/7 human-in-the-loop. When it breaks at 2 AM, our team gets paged, not yours.",2026-02-25 09:00,
+"99.5% uptime SLA.
+If we fail, we credit you. If we break something, our engineers fix it.
+This isn't a SaaS tool you maintain. It's managed automation.",2026-02-26 09:00,
+"Stitchflow works with Okta, Entra, or Google Workspace.
+Assign users in your IdP. We sync them to apps without SCIM.
+Same workflow. Extended to the apps that were left behind.",2026-02-27 09:00,
+"Manual: $12K/app/year
+Enterprise upgrades: 2-5x your current plan
+Stitchflow: <$5K/app/year
+60% cheaper than the operational cost you're already paying.",2026-02-28 09:00,
+"The math:
+SCIM Tax: $700K+ (8 apps)
+Manual: $192K+ (16 apps)
+Stitchflow: <$80K (16 apps)
+That's not a software decision. It's arithmetic.",2026-03-01 09:00,
+"We analyzed 552 apps. 98.7% block automated provisioning.
+We built Stitchflow to solve it.
+• Browser automation for apps without APIs
+• 24/7 human-in-the-loop
+• <$5K per app per year
+The SCIM gap is real. Stitchflow closes it.",2026-03-02 09:00,

@@ -1,0 +1,53 @@
+{
+  "team_members": [
+    {
+      "id": "jay",
+      "name": "Jay Srinivasan",
+      "slack_id": "U_JAY_ID",
+      "role": "CEO",
+      "expertise": ["identity", "strategy", "product"],
+      "can_comment_on": ["SCIM Tax", "Identity Gap", "Cost of Manual", "Industry Trends"],
+      "engagement_weight": 1.0,
+      "active": true
+    },
+    {
+      "id": "shankar",
+      "name": "Shankar",
+      "slack_id": "U_SHANKAR_ID",
+      "role": "CCO",
+      "expertise": ["customer success", "operations", "implementation"],
+      "can_comment_on": ["No SCIM", "Cost of Manual", "Imperfect World", "Customer Stories"],
+      "engagement_weight": 1.0,
+      "active": true
+    }
+  ],
+  "rotation_rules": {
+    "max_engagements_per_post": 4,
+    "min_hours_between_engagements": 2,
+    "cooldown_hours_same_person": 24,
+    "stagger_minutes_min": 30,
+    "stagger_minutes_max": 120
+  },
+  "comment_guidelines": {
+    "good_examples": [
+      "We've seen this with clients too - MFA fatigue is real",
+      "I actually disagree with point 3, here's why...",
+      "This reminds me of a project last quarter...",
+      "The data backs this up - we found similar numbers",
+      "Adding context: in our experience with 500-person companies..."
+    ],
+    "bad_examples": [
+      "Great post!",
+      "So true!",
+      "Agree 100%",
+      "Love this!",
+      "Spot on!"
+    ],
+    "requirements": [
+      "Must add genuine perspective or insight",
+      "Reference personal experience when possible",
+      "Ask follow-up questions that advance the discussion",
+      "Vary engagement types (some like, some comment, some share with thoughts)"
+    ]
+  }
+}
