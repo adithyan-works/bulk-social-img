@@ -7,6 +7,8 @@ Generates editorial illustrations based on prompts with text overlay support
 import os
 import sys
 import base64
+import time
+import random
 from datetime import datetime
 from typing import Optional, Dict
 from google import genai
@@ -21,17 +23,25 @@ except ImportError:
     Image = None
 
 # =============================================================================
-# IMAGE SIZE CONSTANTS - DO NOT CHANGE
+# IMAGE SIZE CONSTANTS - LinkedIn Recommended Sizes (2026)
 # =============================================================================
-TARGET_WIDTH = 1376
-TARGET_HEIGHT = 768
+SOCIAL_SIZES = {
+    "linkedin_feed": (1200, 627),      # Standard LinkedIn post (1.91:1)
+    "linkedin_square": (1080, 1080),   # Square LinkedIn post (1:1)
+    "carousel": (1080, 1080),          # LinkedIn carousel - ALWAYS square
+    "twitter": (1200, 675),            # Twitter/X post
+}
+
+# Default size for backwards compatibility
+DEFAULT_SIZE = "linkedin_feed"
+
 GEMINI_MODEL = "gemini-3-pro-image-preview"  # ALWAYS use this model
 
 # Logo overlay settings
 LOGO_PATH = "references/stitchflow-logo.png"
 LOGO_PADDING_TOP = 24
-LOGO_PADDING_LEFT = 24
-LOGO_WIDTH_PERCENT = 0.08  # 8% of image width
+LOGO_PADDING_RIGHT = 24  # Changed from LEFT to RIGHT
+LOGO_WIDTH_PERCENT = 0.12  # 12% of image width (increased for visibility)
 
 
 # Load environment variables
@@ -54,7 +64,13 @@ STYLE SPECIFICATIONS (Stitchflow Brand):
 - Texture: None
 - Shading: Minimal flat shading only
 - Background: Warm beige (#f7f5f2)
-- Frame: Rounded rectangle with thin border (#ccbaa5)
+
+CANVAS RULE (CRITICAL):
+- Fill the ENTIRE canvas edge-to-edge
+- NO rounded corner borders or frames
+- NO border strokes around the image
+- Content extends to ALL edges of the rectangular canvas
+- The background color (#f7f5f2) fills any empty space to the edges
 
 COLOR PALETTE:
 - Primary blue: #72a5cf (IdP, positive tech elements)
@@ -62,7 +78,6 @@ COLOR PALETTE:
 - Warning orange: #eb6548 (X marks, errors, problems)
 - Text/lines: #2d201d (warm brown - NOT black)
 - Background: #f7f5f2 (warm beige)
-- Border: #ccbaa5 (muted tan)
 """
 
 AVOID_CLICHES = """
@@ -116,8 +131,8 @@ def add_logo_overlay(image_path: str) -> bool:
         # Resize logo with high quality resampling (no stretching/warping)
         logo = logo.resize((target_logo_width, target_logo_height), Image.LANCZOS)
 
-        # Position: top-left with padding
-        position = (LOGO_PADDING_LEFT, LOGO_PADDING_TOP)
+        # Position: top-RIGHT with padding
+        position = (img.width - target_logo_width - LOGO_PADDING_RIGHT, LOGO_PADDING_TOP)
 
         # Paste logo onto image (using logo's alpha channel as mask)
         img.paste(logo, position, logo)
@@ -126,7 +141,7 @@ def add_logo_overlay(image_path: str) -> bool:
         img = img.convert("RGB")
         img.save(image_path)
 
-        print(f"Logo overlay added: {target_logo_width}x{target_logo_height}px at ({LOGO_PADDING_LEFT}, {LOGO_PADDING_TOP})")
+        print(f"Logo overlay added: {target_logo_width}x{target_logo_height}px at top-right ({position[0]}, {position[1]})")
         return True
 
     except Exception as e:
@@ -143,8 +158,9 @@ def generate_image(
     text_overlay: Optional[str] = None,
     title: Optional[str] = None,
     specific_labels: Optional[Dict] = None,
-    include_branding: bool = False,
-    composition: str = "landscape 16:9"
+    size: str = "linkedin_feed",
+    reference_images: Optional[list] = None,
+    filename_prefix: Optional[str] = None
 ) -> Optional[str]:
     """
     Generate an editorial illustration using Gemini API.
@@ -156,12 +172,28 @@ def generate_image(
         text_overlay: Optional text to add at bottom (sentence case)
         title: Optional title to add at top of image
         specific_labels: Dict of specific labels to use (e.g., {"app1": "Non-SCIM app"})
-        include_branding: Whether to include Stitchflow logo
-        composition: Layout description (default "landscape 16:9")
+        size: Image size preset ("linkedin_feed", "linkedin_square", "carousel", "twitter")
+        reference_images: Optional list of image paths to use as reference for consistency
+        filename_prefix: Optional custom prefix for filename (e.g., "jan20_carousel_552apps_v7_slide1")
+                        If not provided, defaults to "blog_{blog_number}_{blog_name}"
 
     Returns:
         Path to generated image, or None if failed
     """
+    # Get target dimensions from size preset
+    target_width, target_height = SOCIAL_SIZES.get(size, SOCIAL_SIZES[DEFAULT_SIZE])
+
+    # Determine composition based on aspect ratio
+    if target_width == target_height:
+        composition = "square 1:1"
+        orientation = "Square"
+    else:
+        aspect = target_width / target_height
+        if aspect > 1.5:
+            composition = f"landscape {target_width}:{target_height}"
+        else:
+            composition = f"portrait {target_width}:{target_height}"
+        orientation = "Landscape" if target_width > target_height else "Portrait"
 
     # Build the prompt
     prompt_parts = []
@@ -173,7 +205,8 @@ def generate_image(
 
 COMPOSITION:
 - Layout: {composition}
-- Orientation: Landscape
+- Orientation: {orientation}
+- Target size: {target_width}x{target_height} pixels
 - Spacing: Generous whitespace, not cluttered
 """)
 
@@ -215,14 +248,8 @@ TEXT OVERLAY (at bottom):
 - This text should be clearly readable and separate from the main illustration
 """)
 
-    # Branding if requested
-    if include_branding:
-        prompt_parts.append("""
-BRANDING:
-- Include a small Stitchflow logo or shield icon
-- Place it in the "solution" or positive section of the image
-- Keep it subtle but visible
-""")
+    # NOTE: Logo/branding is added via post-processing (add_logo_overlay)
+    # Do NOT request logo in Gemini prompt - it produces inconsistent results
 
     # Add anti-cliche guidelines
     prompt_parts.append(AVOID_CLICHES)
@@ -242,22 +269,67 @@ CRITICAL REQUIREMENTS:
     text_prompt = "\n".join(prompt_parts)
 
     print(f"Generating image for Blog {blog_number}: {blog_name}")
+    print(f"Size: {size} ({target_width}x{target_height})")
     print(f"Prompt length: {len(text_prompt)} characters")
     if title:
         print(f"Title: {title}")
     if text_overlay:
         print(f"Text overlay: {text_overlay}")
+    if reference_images:
+        print(f"Reference images: {len(reference_images)} provided")
+
+    # Build contents array - reference images first, then text prompt
+    contents = []
+
+    # Add reference images if provided (for consistency)
+    if reference_images:
+        for ref_path in reference_images:
+            if os.path.exists(ref_path):
+                ref_img = Image.open(ref_path)
+                contents.append(ref_img)
+                print(f"  Added reference: {ref_path}")
+            else:
+                print(f"  Warning: Reference image not found: {ref_path}")
+
+    # Add the text prompt
+    contents.append(text_prompt)
+
+    # Retry configuration for 503 "model overloaded" errors
+    max_retries = 5
+    response = None
+
+    for attempt in range(max_retries):
+        try:
+            # Generate image using Gemini
+            # CRITICAL: Always use GEMINI_MODEL constant - never hardcode model name elsewhere
+            response = client.models.generate_content(
+                model=GEMINI_MODEL,
+                contents=contents,
+                config=types.GenerateContentConfig(
+                    response_modalities=['image', 'text']
+                )
+            )
+            break  # Success - exit retry loop
+        except Exception as api_error:
+            error_str = str(api_error)
+            # Check if it's a 503 overloaded error
+            if "503" in error_str or "overloaded" in error_str.lower():
+                if attempt < max_retries - 1:
+                    wait_time = (2 ** attempt) + random.uniform(0, 1)
+                    print(f"Model overloaded (attempt {attempt + 1}/{max_retries}). Retrying in {wait_time:.1f}s...")
+                    time.sleep(wait_time)
+                else:
+                    print(f"Max retries ({max_retries}) exceeded. Model still overloaded.")
+                    raise api_error
+            else:
+                # Not a 503 error - raise immediately
+                raise api_error
+
+    if response is None:
+        print("No response received after retries")
+        return None
 
     try:
-        # Generate image using Gemini
-        # CRITICAL: Always use GEMINI_MODEL constant - never hardcode model name elsewhere
-        response = client.models.generate_content(
-            model=GEMINI_MODEL,
-            contents=[text_prompt],
-            config=types.GenerateContentConfig(
-                response_modalities=['image', 'text']
-            )
-        )
 
         # Process the response
         print("Processing response...")
@@ -269,7 +341,11 @@ CRITICAL REQUIREMENTS:
             if part.inline_data is not None:
                 # Generate filename
                 timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-                filename = f"generated_images/blog_{blog_number}_{blog_name}_{timestamp}.png"
+                # Use custom prefix if provided, otherwise default to blog_number_name format
+                if filename_prefix:
+                    filename = f"generated_images/{filename_prefix}_{timestamp}.png"
+                else:
+                    filename = f"generated_images/blog_{blog_number}_{blog_name}_{timestamp}.png"
 
                 # Create directory if it doesn't exist
                 os.makedirs("generated_images", exist_ok=True)
@@ -294,9 +370,9 @@ CRITICAL REQUIREMENTS:
                     # Resize to exact target dimensions if needed
                     if Image:
                         img = Image.open(filename)
-                        if img.size != (TARGET_WIDTH, TARGET_HEIGHT):
-                            print(f"Resizing from {img.size} to ({TARGET_WIDTH}, {TARGET_HEIGHT})")
-                            img = img.resize((TARGET_WIDTH, TARGET_HEIGHT), Image.LANCZOS)
+                        if img.size != (target_width, target_height):
+                            print(f"Resizing from {img.size} to ({target_width}, {target_height})")
+                            img = img.resize((target_width, target_height), Image.LANCZOS)
                             img.save(filename)
 
                     # Add logo overlay
@@ -404,7 +480,7 @@ The broken wire represents apps that can't receive the IdP signal - the 30% gap.
             "connected_apps": "Connected app 1, Connected app 2",
             "disconnected_app": "Non-SCIM app"
         },
-        include_branding=False
+        size="linkedin_feed"  # Use "carousel" for 1080x1080 square images
     )
 
     if result:

@@ -1,0 +1,251 @@
+{
+  "members": [
+    {
+      "slack_id": "U08KWN1Q449",
+      "name": "Adithyan",
+      "role": "Design",
+      "timezone": "Asia/Kolkata",
+      "quiet_hours": {
+        "start": "23:00",
+        "end": "10:00"
+      },
+      "can_comment": false,
+      "cooldown_until": null,
+      "snooze_until": null,
+      "opted_out": false
+    },
+    {
+      "slack_id": "U08421AS8L8",
+      "name": "Aishwarya",
+      "role": "Product Manager",
+      "timezone": "Asia/Kolkata",
+      "quiet_hours": {
+        "start": "23:00",
+        "end": "10:00"
+      },
+      "can_comment": true,
+      "cooldown_until": null,
+      "snooze_until": null,
+      "opted_out": false
+    },
+    {
+      "slack_id": "U094LQMDXRQ",
+      "name": "Ananth",
+      "role": "Customer Success",
+      "timezone": "Asia/Kolkata",
+      "quiet_hours": {
+        "start": "23:00",
+        "end": "10:00"
+      },
+      "can_comment": true,
+      "cooldown_until": null,
+      "snooze_until": null,
+      "opted_out": false
+    },
+    {
+      "slack_id": "U083VUDAB32",
+      "name": "Durga",
+      "role": "Customer Success",
+      "timezone": "Asia/Kolkata",
+      "quiet_hours": {
+        "start": "23:00",
+        "end": "10:00"
+      },
+      "can_comment": false,
+      "cooldown_until": null,
+      "snooze_until": null,
+      "opted_out": false
+    },
+    {
+      "slack_id": "U07U9DWPZJT",
+      "name": "Gayathri",
+      "role": "Marketing",
+      "timezone": "Asia/Kolkata",
+      "quiet_hours": {
+        "start": "23:00",
+        "end": "10:00"
+      },
+      "can_comment": false,
+      "cooldown_until": null,
+      "snooze_until": null,
+      "opted_out": false
+    },
+    {
+      "slack_id": "U07QQKXGSN8",
+      "name": "Jane",
+      "role": "Marketing",
+      "timezone": "Asia/Kolkata",
+      "quiet_hours": {
+        "start": "23:00",
+        "end": "10:00"
+      },
+      "can_comment": true,
+      "cooldown_until": null,
+      "snooze_until": null,
+      "opted_out": false
+    },
+    
+    {
+      "slack_id": "U04FX4W3D51",
+      "name": "Jay",
+      "role": "CEO",
+      "timezone": "Asia/Kolkata",
+      "quiet_hours": {
+        "start": "23:00",
+        "end": "10:00"
+      },
+      "can_comment": true,
+      "cooldown_until": null,
+      "snooze_until": null,
+      "opted_out": false
+    },
+    {
+      "slack_id": "U087DCA955H",
+      "name": "Jayanth",
+      "role": "Sales",
+      "timezone": "Asia/Kolkata",
+      "quiet_hours": {
+        "start": "23:00",
+        "end": "10:00"
+      },
+      "can_comment": true,
+      "cooldown_until": null,
+      "snooze_until": null,
+      "opted_out": false
+    },
+    {
+      "slack_id": "U07NFKFDJJH",
+      "name": "Karthik",
+      "role": "QA",
+      "timezone": "Asia/Kolkata",
+      "quiet_hours": {
+        "start": "23:00",
+        "end": "10:00"
+      },
+      "can_comment": false,
+      "cooldown_until": null,
+      "snooze_until": null,
+      "opted_out": false
+    },
+    {
+      "slack_id": "U08LPJ59U3T",
+      "name": "Nihal",
+      "role": "Marketing",
+      "timezone": "Asia/Kolkata",
+      "quiet_hours": {
+        "start": "23:00",
+        "end": "10:00"
+      },
+      "can_comment": false,
+      "cooldown_until": null,
+      "snooze_until": null,
+      "opted_out": false
+    },
+    {
+      "slack_id": "U085X9XC1ME",
+      "name": "Pravinan",
+      "role": "Marketing",
+      "timezone": "Asia/Kolkata",
+      "quiet_hours": {
+        "start": "23:00",
+        "end": "10:00"
+      },
+      "can_comment": false,
+      "cooldown_until": null,
+      "snooze_until": null,
+      "opted_out": false
+    },
+
+    {
+      "slack_id": "U06HBMKGM8C",
+      "name": "Sanjeev",
+      "role": "Marketing",
+      "timezone": "Asia/Kolkata",
+      "quiet_hours": {
+        "start": "23:00",
+        "end": "10:00"
+      },
+      "can_comment": true,
+      "cooldown_until": null,
+      "snooze_until": null,
+      "opted_out": false
+    },
+    {
+      "slack_id": "U04FZMW9L2G",
+      "name": "Shankar",
+      "role": "CCO",
+      "timezone": "Asia/Kolkata",
+      "quiet_hours": {
+        "start": "23:00",
+        "end": "10:00"
+      },
+      "can_comment": true,
+      "cooldown_until": null,
+      "snooze_until": null,
+      "opted_out": false
+    },
+    {
+      "slack_id": "U086YQPBVRD",
+      "name": "Soundraya",
+      "role": "Customer Success",
+      "timezone": "Asia/Kolkata",
+      "quiet_hours": {
+        "start": "23:00",
+        "end": "10:00"
+      },
+      "can_comment": true,
+      "cooldown_until": null,
+      "snooze_until": null,
+      "opted_out": false
+    },
+    {
+      "slack_id": "U07TRH90A83",
+      "name": "Tommy",
+      "role": "Engineering",
+      "timezone": "Asia/Kolkata",
+      "quiet_hours": {
+        "start": "23:00",
+        "end": "10:00"
+      },
+      "can_comment": false,
+      "cooldown_until": null,
+      "snooze_until": null,
+      "opted_out": false
+    },
+    {
+      "slack_id": "U09A7PKPE78",
+      "name": "Valli",
+      "role": "Sales",
+      "timezone": "Asia/Kolkata",
+      "quiet_hours": {
+        "start": "23:00",
+        "end": "10:00"
+      },
+      "can_comment": false,
+      "cooldown_until": null,
+      "snooze_until": null,
+      "opted_out": false
+    },
+    {
+      "slack_id": "U080A10AUF5",
+      "name": "Vinetha",
+      "role": "QA",
+      "timezone": "Asia/Kolkata",
+      "quiet_hours": {
+        "start": "23:00",
+        "end": "10:00"
+      },
+      "can_comment": false,
+      "cooldown_until": null,
+      "snooze_until": null,
+      "opted_out": false
+    }
+  ],
+  "settings": {
+    "comment_duty_count": 2,
+    "reactor_count_min": 5,
+    "reactor_count_max": 8,
+    "cooldown_hours": 24,
+    "entropy_skip_rate": 0.12
+  }
+}

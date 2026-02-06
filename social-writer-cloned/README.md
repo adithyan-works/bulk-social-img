@@ -2,6 +2,8 @@
 
 Generates and schedules LinkedIn and Twitter/X content for Stitchflow.
 
+**Total: 250 posts across 7 accounts, ready for Buffer upload**
+
 ---
 
 ## Quick Start
@@ -17,13 +19,29 @@ npm run export-csv -- --file ../content/drafts/company-linkedin-6-weeks.md -o ..
 
 ## Content
 
-| Person | Platform | File | Posts |
-|--------|----------|------|-------|
-| Company | LinkedIn | `content/drafts/company-linkedin-6-weeks.md` | 42 |
-| Company | Twitter | `content/drafts/company-twitter-6-weeks.md` | 42 |
-| Jay (CEO) | Twitter | `content/drafts/jay-twitter-combined-2x-daily.md` | 74 |
-| Jay (CEO) | LinkedIn | `content/drafts/jay-linkedin-batch-01.md` | 6 |
-| Shankar (CCO) | LinkedIn | `content/drafts/shankar-weeks-combined.md` | 19 |
+| Person | Platform | File | Posts | Time (ET) |
+|--------|----------|------|-------|-----------|
+| Company | LinkedIn | `company-linkedin-6-weeks.md` | 42 | 9:00 AM |
+| Company | Twitter | `company-twitter-6-weeks.md` | 42 | 9:00 AM |
+| Jay (CEO) | LinkedIn | `all-weeks-combined-v2.md` | 37 | 9:00 AM |
+| Jay (CEO) | Twitter | `jay-twitter-combined-2x-daily.md` | 74 | 8:00 AM / 12:30 PM |
+| Shankar (CCO) | LinkedIn | `shankar-weeks-combined.md` | 19 | 10:00 AM |
+| Jayanth | LinkedIn | `jayanth-linkedin-6-weeks.md` | 18 | 9:30 AM |
+| Valli | LinkedIn | `valli-linkedin-6-weeks.md` | 18 | 10:30 AM |
+
+All content files in `content/drafts/`. All CSVs ready in `TO_SCHEDULE/`.
+
+---
+
+## Author Voices
+
+| Author | Voice | Focus |
+|--------|-------|-------|
+| **Jay** | Provocative, strategic | Calls out vendors, SCIM Tax |
+| **Shankar** | Empathetic, operational | Customer stories, team relief |
+| **Company** | Factual, data-forward | Product + proof |
+| **Jayanth** | Field reporter | Cost/hours, pattern observations |
+| **Valli** | Field reporter | Gap/compliance, pattern observations |
 
 ---
 
@@ -85,6 +103,10 @@ social-writer/
 │   └── published/       # Archive of posted content
 ├── config/
 │   └── personalities/   # Voice/style guides per person
+│       ├── jay-ceo.md
+│       ├── shankar-cco.md
+│       ├── jayanth.md
+│       └── valli.md
 ├── templates/           # Post templates by format
 ├── buffer/              # CSV export scripts
 ├── TO_SCHEDULE/         # Generated CSVs ready for Buffer
@@ -96,9 +118,15 @@ social-writer/
 ## Content Sources
 
 Content is generated from data in the `blog-writer` repo:
-- `5-proof/key-statistics.md` - All stats and data points
-- `5-proof/community-feedback.md` - 714 organic quotes
-- `blogs/published/` - 40+ blogs for repurposing
+
+| Source | Purpose |
+|--------|---------|
+| `2-positioning/golden-messaging.md` | Core messaging, two villains framework |
+| `3-pov/writing-style-guide.md` | Voice, tone, DO's and DON'Ts |
+| `4-data/app-scim-database/*.md` | 721 individual app SCIM reports |
+| `5-proof/key-statistics.md` | All stats (721 apps, $12K/app, 101 hours) |
+| `5-proof/community-feedback.md` | 714 organic quotes |
+| `5-proof/core-insights.md` | 110 ready-made content angles |
 
 ---
 
@@ -112,7 +140,9 @@ Content is generated from data in the `blog-writer` repo:
 | Company | LinkedIn | 9:00 AM | 7:30 PM |
 | Company | Twitter | 9:00 AM | 7:30 PM |
 | Jay | LinkedIn | 9:00 AM | 7:30 PM |
+| Jayanth | LinkedIn | 9:30 AM | 8:00 PM |
 | Shankar | LinkedIn | 10:00 AM | 8:30 PM |
+| Valli | LinkedIn | 10:30 AM | 9:00 PM |
 | Jay | Twitter PM | 12:30 PM | 11:00 PM |
 
 Times chosen so India team can engage immediately after posting (US morning = India evening).

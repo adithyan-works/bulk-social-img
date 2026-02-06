@@ -1,0 +1,12 @@
+{
+  "task": "552 Apps Carousel - V7 (Departure Board)",
+  "status": "completed",
+  "approach": "Departure Board metaphor",
+  "prompts_file": "prompts/carousel_552-apps_v7_spec.md",
+  "outputs": [
+    "generated_images/jan20_carousel_552apps_v7_slide1_hook_20260205_150311.png",
+    "generated_images/jan20_carousel_552apps_v7_slide2_cancelled_20260205_150353.png",
+    "generated_images/jan20_carousel_552apps_v7_slide3_delayed_20260205_150425.png",
+    "generated_images/jan20_carousel_552apps_v7_slide4_boarding_20260205_150534.png"
+  ]
+}

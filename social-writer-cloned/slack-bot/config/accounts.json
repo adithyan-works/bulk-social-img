@@ -1,0 +1,60 @@
+{
+  "accounts": [
+    {
+      "id": "jay_linkedin",
+      "name": "Jay",
+      "platform": "linkedin",
+      "type": "personal",
+      "keywords": ["Jay"],
+      "boost": true
+    },
+    {
+      "id": "jay_x",
+      "name": "Jay",
+      "platform": "x",
+      "type": "personal",
+      "keywords": ["Jay"],
+      "boost": true
+    },
+    {
+      "id": "shankar_linkedin",
+      "name": "Shankar",
+      "platform": "linkedin",
+      "type": "personal",
+      "keywords": ["Shankar"],
+      "boost": true
+    },
+    {
+      "id": "valli_linkedin",
+      "name": "Valli",
+      "platform": "linkedin",
+      "type": "personal",
+      "keywords": ["Valli"],
+      "boost": true
+    },
+    {
+      "id": "jayanth_linkedin",
+      "name": "Jayanth",
+      "platform": "linkedin",
+      "type": "personal",
+      "keywords": ["Jayanth"],
+      "boost": true
+    },
+    {
+      "id": "company_linkedin",
+      "name": "Stitchflow",
+      "platform": "linkedin",
+      "type": "company",
+      "keywords": ["Stitchflow", "New LinkedIn Social Post"],
+      "boost": true
+    },
+    {
+      "id": "company_x",
+      "name": "Stitchflow",
+      "platform": "x",
+      "type": "company",
+      "keywords": ["Stitchflow", "New X Social Post"],
+      "boost": true
+    }
+  ]
+}

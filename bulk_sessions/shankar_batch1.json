@@ -1,0 +1,241 @@
+{
+  "task": "Single Image Generation - Shankar CCO Posts (8)",
+  "created": "2026-01-31T10:00:00Z",
+  "updated": "2026-01-31T10:00:00Z",
+  "status": "generating",
+  "personality": "cco",
+  "platform": "linkedin",
+  "format": "single_image",
+  "source_file": "social-writer-cloned/TO_SCHEDULE/shankar-linkedin.csv",
+  "items": {
+    "post_01_552_apps": {
+      "title": "552 Apps Database",
+      "date": "2026-01-20",
+      "content": "55% have no SCIM at any price. 43% lock it behind enterprise tiers. Apps that include it? 8 total. Slack no-downgrade, Notion SSO-only, Jira +33% for Guard.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "Pie Chart Reality",
+          "description": "Large pie chart with 3 segments: 55% (gray, 'No SCIM'), 43% (rose, 'Enterprise Only'), 2% (emerald, '8 apps'). The tiny emerald slice is highlighted. '552 Apps' label. CCO figure presenting the data."
+        },
+        {
+          "num": 2,
+          "concept": "App Wall with Tags",
+          "description": "Wall of 552 small app placeholder squares. Most are gray (no SCIM), some rose (enterprise), 8 highlighted emerald. Visual sea of gray showing the reality. 'We track all of this' message."
+        },
+        {
+          "num": 3,
+          "concept": "Database Document",
+          "description": "Spreadsheet/database view showing app listings with columns: App, SCIM Status, Tier, Catches. Notable entries highlighted (Slack: no downgrade, Notion: SSO only, Jira: +33%). CCO figure with the research."
+        }
+      ],
+      "selected": 3,
+      "selected_description": "Spreadsheet/database view showing app listings with columns: App, SCIM Status, Tier, Catches. Notable entries highlighted - Slack: 'No downgrade ever', Notion: 'SSO only on Business', Jira: '+33% for Guard'. Column headers clearly visible. '552 Apps Cataloged' as title. Research/data feel. CCO figure with clipboard reviewing the research. Warm beige background, rose highlights for catches, blue for status column.",
+      "status": "pending",
+      "outputs": {
+        "linkedin": null
+      }
+    },
+    "post_02_295_gaps": {
+      "title": "295 Identity Gaps Average",
+      "date": "2026-01-21",
+      "content": "Average organization has 295 identity gaps - orphaned accounts, missing provisions, wrong permissions. With Okta/Entra fully deployed. Stitchflow closes those gaps.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "Gap Counter Dashboard",
+          "description": "Large dashboard display showing '295' prominently in rose. Below: breakdown icons - orphaned accounts, missing accounts, wrong permissions. IdP logo showing 'Connected' but gaps still exist. CCO pointing at the reality."
+        },
+        {
+          "num": 2,
+          "concept": "Bridge with Holes",
+          "description": "Bridge from IdP to apps with 295 visible holes/gaps in the structure. Some users falling through. Stitchflow patching the holes with emerald repairs. 'We close the gaps' message."
+        },
+        {
+          "num": 3,
+          "concept": "Iceberg Truth",
+          "description": "IdP dashboard showing green/success above waterline. Below waterline: 295 gaps visible - orphaned accounts, missing provisions, wrong levels. 'What your dashboard doesn't show' message."
+        }
+      ],
+      "selected": 3,
+      "selected_description": "Iceberg visualization: ABOVE waterline shows IdP dashboard with green checkmarks, 'All Connected' status, everything looking good. BELOW waterline (much larger) shows the hidden reality: 295 gaps visualized - orphaned account icons, missing provision icons, wrong permission icons floating in the depths. Rose coloring for the underwater gaps. 'What your dashboard doesn't show' as message. Blue water line dividing the two realities.",
+      "status": "pending",
+      "outputs": {
+        "linkedin": null
+      }
+    },
+    "post_03_70_30_split": {
+      "title": "The 70/30 Split",
+      "date": "2026-01-22",
+      "content": "Okta/Entra handles 70% of apps. The other 30% - finance, vertical software, legacy - is manual. That 30% is where the 295 gaps live. That's where we operate.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "Territory Map",
+          "description": "Map divided: 70% blue territory (IdP land, organized), 30% gray/rose territory (manual land, chaotic). Stitchflow flag planted in the 30%. '295 gaps live here' callout on the manual side."
+        },
+        {
+          "num": 2,
+          "concept": "Two Worlds",
+          "description": "Split screen: LEFT 70% shows neat automated flow (IdP \u2192 apps, emerald). RIGHT 30% shows chaotic manual work (spreadsheets, sticky notes, rose). CCO figure bridging the two with Stitchflow."
+        },
+        {
+          "num": 3,
+          "concept": "Completion Ring",
+          "description": "Circular progress ring: 70% filled (blue, IdP). 30% unfilled (rose, 'Manual'). Stitchflow completing the ring to 100% (emerald). 'We complete the last 30%' message."
+        }
+      ],
+      "selected": 1,
+      "selected_description": "Map visualization divided into territories: LEFT 70% is blue 'IdP Territory' - organized, grid pattern, automated arrows flowing. RIGHT 30% is gray/rose 'Manual Territory' - chaotic, scattered apps, messy connections. Stitchflow flag (emerald) planted firmly in the 30% territory. '295 gaps live here' callout pointing to the manual zone. Border between territories clearly visible.",
+      "status": "pending",
+      "outputs": {
+        "linkedin": null
+      }
+    },
+    "post_04_finance_apps": {
+      "title": "Finance Apps - No SCIM",
+      "date": "2026-01-23",
+      "content": "QuickBooks, ADP, Gusto, FreshBooks, Bill.com - no SCIM. Apps handling finances require manual management. Stitchflow: browser automation handles it like you would.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "Finance App Lockout",
+          "description": "5 finance app icons (QuickBooks, ADP, Gusto, FreshBooks, Bill.com) each with red 'NO SCIM' lock. Dollar signs around them (they handle money). IT person manually unlocking each. Stitchflow key unlocking all at once."
+        },
+        {
+          "num": 2,
+          "concept": "Robot Admin",
+          "description": "Browser window showing admin console. Stitchflow robot arm clicking 'Remove User' button - same action a human would do. 'We click what you'd click' message. App logos visible in browser tabs."
+        },
+        {
+          "num": 3,
+          "concept": "Manual vs Automated",
+          "description": "Split: LEFT shows exhausted IT person manually logging into 5 finance apps. RIGHT shows same 5 apps automated via Stitchflow browser automation. '24/7' badge on the automated side."
+        }
+      ],
+      "selected": 2,
+      "selected_description": "Browser window showing finance app admin console (generic QuickBooks-style UI). Robot/mechanical arm clicking the 'Remove User' button - exactly what a human would click. Multiple browser tabs visible at top showing ADP, Gusto, FreshBooks, Bill.com. Message: 'We click what you'd click'. The robot arm is precise, not AI/probabilistic. Warm beige background, blue browser chrome.",
+      "status": "pending",
+      "outputs": {
+        "linkedin": null
+      }
+    },
+    "post_05_human_in_loop": {
+      "title": "Human-in-the-Loop",
+      "date": "2026-01-24",
+      "content": "Browser automation breaks - UIs change, CAPTCHAs, MFA. When unexpected happens, it halts. Within 15 min, engineer fixes it in secure environment. 99.5% uptime SLA.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "Safety Net",
+          "description": "Automation running on a tightrope. Safety net below labeled 'Human-in-the-Loop'. When automation wobbles (CAPTCHA, UI change), net catches it. Engineer fixing, automation resumes. '15 min response' callout."
+        },
+        {
+          "num": 2,
+          "concept": "Halt and Fix",
+          "description": "Three-panel sequence: 1) Automation running smoothly (emerald). 2) Unexpected obstacle - HALT sign appears (yellow). 3) Engineer arrives, fixes, resume (emerald). '99.5% SLA' badge."
+        },
+        {
+          "num": 3,
+          "concept": "Never Guesses",
+          "description": "Robot arm at a fork - one path clear, one unexpected. Instead of guessing, it STOPS with red light. Human engineer takes over, navigates correctly. 'Halts immediately. Never guesses.' message."
+        }
+      ],
+      "selected": 3,
+      "selected_description": "Robot arm at a decision fork in the road. One path is clear and validated (emerald arrow). Other path has unexpected obstacle (CAPTCHA, UI change). Instead of guessing which way, robot arm shows RED STOP indicator and HALTS completely. Human engineer figure stepping in to navigate correctly. 'Halts immediately. Never guesses.' as message. Yellow for caution/stop, emerald for validated path.",
+      "status": "pending",
+      "outputs": {
+        "linkedin": null
+      }
+    },
+    "post_06_deterministic": {
+      "title": "Deterministic, Not AI",
+      "date": "2026-01-25",
+      "content": "'This looks like a delete button' is not acceptable for removing accounts. Pre-validated logic. If unexpected, we halt and human fixes it. Not guessing with access controls.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "AI vs Logic",
+          "description": "Split screen: LEFT shows AI robot looking at button saying 'This LOOKS like delete' (rose, uncertain). RIGHT shows deterministic system with clear path: 'This IS delete' (emerald, validated). 'No guessing' message."
+        },
+        {
+          "num": 2,
+          "concept": "Pre-Validated Path",
+          "description": "Flowchart with only validated paths. Each step has checkmark. Dead-end branches marked 'HALT - Human Fixes'. No probabilistic branches. 'Pre-validated logic only' message."
+        },
+        {
+          "num": 3,
+          "concept": "Access Control Lock",
+          "description": "Large access control lock. AI key (rose) labeled 'Maybe?' being rejected. Deterministic key (emerald) labeled 'Validated' opening the lock. 'Not guessing with your access controls' message."
+        }
+      ],
+      "selected": 2,
+      "selected_description": "Clean flowchart showing pre-validated automation paths. Each step has a checkmark indicating validation. Main path flows smoothly with emerald arrows. Side branches exist but end in 'HALT - Human Fixes' nodes (yellow stop signs). No probabilistic branches, no 'maybe' nodes. 'Pre-validated logic only' as title. Contrast with what AI would do (implied). Clean, logical, certain.",
+      "status": "pending",
+      "outputs": {
+        "linkedin": null
+      }
+    },
+    "post_07_idp_exclusions": {
+      "title": "IdP Exclusions",
+      "date": "2026-01-26",
+      "content": "Marketo only supports Azure/Google - Okta excluded. Azure DevOps: Entra only. Cloudflare: Okta/Entra only. FreshBooks: Okta workaround only. Stitchflow doesn't care which IdP you use.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "Compatibility Chaos",
+          "description": "Matrix/grid showing apps vs IdPs. Many cells marked with X (incompatible). Marketo row: Azure \u2713, Google \u2713, Okta X. Confusion everywhere. Stitchflow row at bottom: ALL checkmarks."
+        },
+        {
+          "num": 2,
+          "concept": "Exclusive Doors",
+          "description": "4 app doors (Marketo, Azure DevOps, Cloudflare, FreshBooks) each with different 'IdP Required' signs blocking entry. Stitchflow as universal key that opens all regardless of IdP."
+        },
+        {
+          "num": 3,
+          "concept": "IdP Roulette",
+          "description": "Spinning wheel with IdP logos. Each app points to specific segments only. 'Wrong IdP? Manual.' Stitchflow bypasses the wheel entirely. 'We don't care which IdP' message."
+        }
+      ],
+      "selected": 2,
+      "selected_description": "4 app doors in a row: Marketo door has sign 'Azure/Google Only - Okta Blocked', Azure DevOps door has 'Entra Only', Cloudflare door has 'Okta/Entra Only', FreshBooks door has 'Okta Workaround Only'. Each door has different colored key slots. IT admin frustrated with handful of different keys. Stitchflow shown as universal master key (emerald) that opens ALL doors regardless. 'We don't care which IdP' message.",
+      "status": "pending",
+      "outputs": {
+        "linkedin": null
+      }
+    },
+    "post_08_partial_scim": {
+      "title": "Partial SCIM Problems",
+      "date": "2026-01-27",
+      "content": "Typeform: create but can't deprovision. KnowBe4: one-way only. Docebo: $25K but hierarchies not provisionable. Partial SCIM = no SCIM to us. Browser automation either way.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "Half-Built Bridges",
+          "description": "Three bridges (Typeform, KnowBe4, Docebo) each only half-built. Typeform: entry ramp only. KnowBe4: one direction. Docebo: missing middle section. 'Partial = Broken' message."
+        },
+        {
+          "num": 2,
+          "concept": "Incomplete Checkboxes",
+          "description": "Three app cards with SCIM checkbox - but each partially filled. Typeform: 'Create \u2713 Deprovision \u2717'. KnowBe4: 'Sync \u2192 only'. Docebo: 'Hierarchies: N/A'. 'Partial SCIM = No SCIM' verdict."
+        },
+        {
+          "num": 3,
+          "concept": "Security Gap Meter",
+          "description": "Security meter for 3 apps. Each shows partial fill with gap highlighted. Typeform gap: 'Orphan accounts'. KnowBe4 gap: 'Manual sync still needed'. Docebo gap: '$25K and still broken'."
+        }
+      ],
+      "selected": 3,
+      "selected_description": "Three security/completeness meters for Typeform, KnowBe4, Docebo. Each meter shows partial fill with visible GAP: Typeform meter ~50% full, gap labeled 'Can't Deprovision - Orphan Risk'. KnowBe4 meter ~60% full, gap labeled 'One-Way Only - Manual Sync Needed'. Docebo meter ~40% full, gap labeled '$25K and Hierarchies Still Broken'. Verdict stamp: 'PARTIAL = NO SCIM'. Rose for gaps, gray for filled portions.",
+      "status": "pending",
+      "outputs": {
+        "linkedin": null
+      }
+    }
+  },
+  "progress": {
+    "total": 8,
+    "completed": 0,
+    "current": null
+  }
+}

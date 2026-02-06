@@ -1,0 +1,304 @@
+{
+  "task": "Single Image Generation - All 22 Posts",
+  "created": "2026-01-30T10:00:00Z",
+  "updated": "2026-01-30T20:37:01.716428Z",
+  "status": "completed",
+  "personality": "company",
+  "platform": "linkedin",
+  "format": "single_image",
+  "source_file": "social-writer-cloned/TO_SCHEDULE/company-linkedin-segmented.csv",
+  "items": {
+    "post_01_pricing_multipliers": {
+      "title": "The Pricing Multipliers",
+      "date": "2026-01-22",
+      "visual_type": "Table visual",
+      "content": "What vendors charge to unlock SCIM: GitHub 5.25x, HubSpot 4.0x, Figma 3.4x, Dropbox 3-5x, Slack 2.2x. For a 1,000-person company, the combined SCIM Tax exceeds $700,000/year.",
+      "selected": 1,
+      "selected_concept": "Price Tag Stack",
+      "selected_description": "IT admin looking at 5 SaaS app icons arranged vertically, each with a large price tag showing their multiplier (5.25x, 4.0x, etc). Tags get progressively larger/redder toward top. Bottom shows small emerald Stitchflow logo as alternative. Warm beige background, rose-500 for cost indicators.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/01_pricing_multipliers_20260130_194721.png"
+      }
+    },
+    "post_02_12k_per_app": {
+      "title": "$12,000 Per App Per Year",
+      "date": "2026-01-23",
+      "visual_type": "Hero stat + breakdown",
+      "content": "What does it cost to manage an app without SCIM? License waste: $3,925/app/year, IT labor: $6,088/app/year (101 hours), Compliance gaps: $1,741/app/year. Total: ~$12,000/app/year.",
+      "selected": 2,
+      "selected_concept": "Stacked Costs",
+      "selected_description": "Three horizontal bars stacked vertically forming $12K total. Bottom bar: 'License Waste' ($3,925, gray). Middle bar: 'IT Labor' ($6,088, blue-500). Top bar: 'Compliance Gaps' ($1,741, rose-500). IT admin next to the stack looking concerned. Clean data visualization style.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/02_12k_per_app_20260130_195039.png"
+      }
+    },
+    "post_03_101_hours": {
+      "title": "101 Hours Per App",
+      "date": "2026-01-24",
+      "visual_type": "Time metric + list",
+      "content": "Where does IT time actually go when there's no SCIM? Provisioning new users, Deprovisioning departures, Access reviews, Firefighting, Error correction. 101 hours = 2.5 weeks of full-time work per app.",
+      "selected": 3,
+      "selected_concept": "Task Mountain (Modified)",
+      "selected_description": "FRONT VIEW of massive mountain made of 5 stacked task layers (Provisioning at base, Deprovisioning, Access reviews, Firefighting, Error correction at peak). Mountain dominates the frame - BIG and imposing. IT admin very small at bottom looking up at the mountain. '101 HOURS' sign/flag at summit. Each layer labeled with task name. Mountain in gray/rose tones, warm beige background. Dramatic scale difference between tiny human and massive task mountain.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/03_101_hours_20260130_195122.png"
+      }
+    },
+    "post_04_labor_outliers": {
+      "title": "The Labor-Intensive Outliers",
+      "date": "2026-01-25",
+      "visual_type": "Ranked bar chart",
+      "content": "Not every app costs 101 hours. Some cost twice that. Freshservice: 233, Gainsight: 242, ClickUp: 217, Monday.com: 190, ADP: 136. Gainsight alone = 6 full work weeks.",
+      "selected": 1,
+      "selected_concept": "Horizontal Bars",
+      "selected_description": "Clean horizontal bar chart with 5 apps ranked. Gainsight (242) at top with longest bar in red-orange, others descending. IT admin next to bars looking exhausted. Simple labels with hour counts. Warm beige background, clean data viz style.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/04_labor_outliers_20260130_195152.png"
+      }
+    },
+    "post_05_8_apps_right": {
+      "title": "The 8 Apps That Do It Right",
+      "date": "2026-01-26",
+      "visual_type": "Checkmark list",
+      "content": "Most vendors paywall SCIM. These 8 include it on their base tier: Ramp, 15Five, HiBob, AWS IAM Identity Center, Tableau Cloud, Netskope, Klaviyo, NinjaRMM.",
+      "selected": 1,
+      "selected_concept": "Green Checkmark Grid (Modified)",
+      "selected_description": "2x4 grid of 8 generic rounded-square app placeholder icons (no specific logos), each with emerald checkmark badge. Clean, celebratory layout. IT admin giving thumbs up on the side. Emerald-500 dominant color for success. Warm beige background. Simple, positive mood. Text label near grid: 'SCIM Included on Base Tier'.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/05_8_apps_right_20260130_195234.png"
+      }
+    },
+    "post_06_worst_case_1_34m": {
+      "title": "The Worst Case: $1.34M",
+      "date": "2026-01-27",
+      "visual_type": "Large hero number",
+      "content": "Across 27 organizations, we found one outlier: 1,008 identity gaps, $565K in unused licenses, 8,895 IT hours per year, $1.34M in total annual impact.",
+      "selected": 1,
+      "selected_concept": "Giant Number",
+      "selected_description": "Massive '$1.34M' text dominating the image. IT admin tiny at bottom looking up at the number. Three smaller stat callouts around the number: gaps, licenses, hours. Red-orange for the main number, warm beige background.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/06_worst_case_1_34m_20260130_200139.png"
+      }
+    },
+    "post_07_422_gaps_okta": {
+      "title": "422 Identity Gaps - With Okta Deployed",
+      "date": "2026-01-28",
+      "visual_type": "Split visualization",
+      "content": "You bought Okta. You centralized identity. Okta-enabled organizations still have an average of 422 identity and access gaps. 70% Okta. 30% Stitchflow. 100% coverage.",
+      "selected": 1,
+      "selected_concept": "70/30 Split Screen (Modified)",
+      "selected_description": "Image split vertically: left 70% shows a SHIELD with Okta logo covering organized apps (emerald, neat rows, connected). Right 30% shows the gap - disconnected/floating apps with '422 GAPS' callout (rose, messy). The shield clearly covers 70% of the visual. IT admin at the boundary bridging the gap with Stitchflow emerald glow extending coverage to remaining 30%. Clear visual contrast between protected and unprotected zones.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/07_422_gaps_okta_20260130_201933.png"
+      }
+    },
+    "post_08_orphaned_accounts": {
+      "title": "Orphaned Accounts by App",
+      "date": "2026-01-29",
+      "visual_type": "Ranked table",
+      "content": "How many ex-employees still have access? Per 500 employees: ADP: 52, ClickUp: 50, Salesforce: 23, Freshservice: 19. ADP - the payroll system - has the highest orphan rate.",
+      "selected": "custom_1",
+      "selected_concept": "Forgotten Keys",
+      "selected_description": "4 app icons (ADP, ClickUp, Salesforce, Freshservice) arranged vertically or in grid. Each app has old employee keycards/access badges floating around it, still glowing 'ACTIVE' in red-orange. Counts visible next to each app: ADP:52, ClickUp:50, Salesforce:23, Freshservice:19. ADP has the most keycards clustered around it. Security risk feel - these are ex-employees who still have access. IT admin with flashlight discovering the forgotten active badges. Warm beige background, red-orange warning accents for active keycards.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/08_orphaned_accounts_20260130_202120.png"
+      }
+    },
+    "post_09_sales_stack_cost": {
+      "title": "The Sales Stack Cost",
+      "date": "2026-01-30",
+      "visual_type": "3-tier comparison",
+      "content": "For a 1,000-person company: Manual management: $235,000/year, Enterprise upgrades for SCIM: $1.1M/year, Stitchflow: ~$40,000/year (8 apps). At $80K base comp, the manual cost is 3 sales reps you're not hiring.",
+      "selected": "3_modified",
+      "selected_concept": "Three Sales Reps + Salary Labels",
+      "selected_description": "Split image: LEFT side shows 3 empty office desk chairs, each with a floating salary label '$80K/yr' above it. Total label shows '$240K = 3 Sales Reps Not Hired'. Chairs are empty/vacant - clearly representing unfilled positions due to budget going to manual management. RIGHT side shows Stitchflow logo with '$40K' badge, with emerald glow indicating savings. IT admin in center doing the math, pointing at the comparison. Gray for empty chairs, emerald for Stitchflow savings. Clear message: manual management costs as much as 3 new hires.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/09_sales_stack_cost_20260130_202214.png"
+      }
+    },
+    "post_10_devops_irony": {
+      "title": "DevOps: The Irony of Security Tools",
+      "date": "2026-01-31",
+      "visual_type": "Ironic contrast list",
+      "content": "GitHub: Enterprise only ($21/user), GitLab: Included on Premium ($29/user), CircleCI: None, Terraform Cloud: None, Snyk: None. Snyk - a tool that scans your code for vulnerabilities - can't automate its own user access.",
+      "selected": "custom_2",
+      "selected_concept": "Security Report Card",
+      "selected_description": "Report card/grading sheet for 5 DevOps tools (GitHub, GitLab, CircleCI, Terraform Cloud, Snyk). Each tool has two grades visible: 'Code Security: A+' and 'User Security: F'. Snyk prominently featured with both grades visible - the irony of a security tool failing at user security. GitLab slightly better (has SCIM on Premium). IT admin looking disappointed at the grades. Clean report card layout. Emerald for A+ grades, red-orange for F grades. Warm beige paper background feel.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/10_devops_irony_20260130_202350.png"
+      }
+    },
+    "post_11_ai_coding_tools": {
+      "title": "AI Coding Tools: 100% Paywall SCIM",
+      "date": "2026-02-01",
+      "visual_type": "Bold callout",
+      "content": "Claude Code, Cursor, GitHub Copilot, Windsurf, Replit - all require Enterprise for SCIM. No exceptions. These tools have access to your source code. Manual management cost for 200-person engineering team exceeds $63K/year.",
+      "selected": 3,
+      "selected_concept": "Source Code Keys",
+      "selected_description": "Large key labeled 'Source Code Access' with 5 AI tools holding onto it. Each tool has '$$$' price tag. IT admin watching nervously. Yellow-500 for attention, rose for cost. Security concern visualization.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/11_ai_coding_tools_20260130_202427.png"
+      }
+    },
+    "post_12_figma_markup": {
+      "title": "Figma: 3.4x Markup",
+      "date": "2026-02-03",
+      "visual_type": "Price comparison",
+      "content": "Figma Professional: $16/user/month. Figma Organization (for SCIM): $55/user/month. For 100 designers: $46,800/year in additional cost.",
+      "selected": "custom_2",
+      "selected_concept": "Figma Canvas Meta",
+      "selected_description": "A Figma artboard/canvas showing the price comparison AS a design mockup - meta/self-referential. The canvas shows: '$16/user \u2192 $55/user' with 'x3.4' multiplier badge. Frame/layer panel visible on side. Figma's own interface elements (toolbar, layers, properties) framing the cost comparison. IT admin or designer figure looking at the design. Total cost '$46,800/yr' as a text layer in the design. Humor: the design tool designing its own cost problem. Clean Figma-style UI, warm beige for canvas area.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/12_figma_markup_20260130_202646.png"
+      }
+    },
+    "post_13_quickbooks_no_scim": {
+      "title": "QuickBooks: No SAML, No SCIM",
+      "date": "2026-02-04",
+      "visual_type": "Problem/solution frame",
+      "content": "The most widely used accounting software in America doesn't support SAML or SCIM at any price. The tool handling your company's finances has 2005-era identity management.",
+      "selected": 1,
+      "selected_concept": "Retro Computer",
+      "selected_description": "Split image: modern SaaS apps on left, QuickBooks represented as old 2005-era beige computer/CRT on right. 'NO SAML, NO SCIM' error on old screen. IT admin frustrated. Gray/beige for old tech, modern colors for contrast.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/13_quickbooks_no_scim_20260130_202733.png"
+      }
+    },
+    "post_14_gusto_jit_trap": {
+      "title": "Gusto: The JIT Trap",
+      "date": "2026-02-05",
+      "visual_type": "Before/after",
+      "content": "Gusto has Just-In-Time provisioning - accounts are created automatically on first login. But no automated deprovisioning. Employees get created automatically. They never get removed automatically.",
+      "selected": "custom_1",
+      "selected_concept": "Conveyor Pileup",
+      "selected_description": "Conveyor belt system: LEFT side shows users sliding in smoothly on conveyor belt to Gusto (automatic, emerald arrows, 'JIT: ON' label). RIGHT side shows the end of the belt where users pile up in a growing stack/jam - no exit, no removal (rose, 'AUTO-DEPROV: OFF' label). The pileup is visually dramatic - users stacking on top of each other. Gusto logo in the center of the system. IT admin at the pileup end trying to manually remove users one by one. Visual jam/gridlock feeling. Warm beige background.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/14_gusto_jit_trap_20260130_202916.png"
+      }
+    },
+    "post_15_notion_sso_scim": {
+      "title": "Notion: SSO Without SCIM",
+      "date": "2026-02-06",
+      "visual_type": "Feature comparison",
+      "content": "Notion Business ($20/user/month) includes SAML SSO. SCIM? Enterprise only. You can authenticate users. You just can't provision them automatically.",
+      "selected": 3,
+      "selected_concept": "Login vs Provision",
+      "selected_description": "Two-panel: Left shows user logging in easily to Notion (SSO works, emerald). Right shows IT admin manually creating accounts (SCIM missing, rose). Same user, different experiences. Split-screen layout.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/15_notion_sso_scim_20260130_203013.png"
+      }
+    },
+    "post_16_slack_lock_in": {
+      "title": "Slack: The Permanent Lock-In",
+      "date": "2026-02-07",
+      "visual_type": "Price + lock visual",
+      "content": "Slack Pro: $8.75/user. Slack Enterprise Grid: $19/user. The catch: Once you upgrade, you can never downgrade. Ever.",
+      "selected": "custom_1",
+      "selected_concept": "Contract Fine Print",
+      "selected_description": "Slack contract/agreement document prominently displayed. Key clause highlighted in red-orange warning: 'NO DOWNGRADES. EVER.' Price tiers visible on document: Pro $8.75/user, Enterprise Grid $19/user. Fine print emphasized. Signature line at bottom. Legal/binding feel. IT admin reading the fine print with magnifying glass, concerned expression. Slack logo on the document header. Warm beige paper background, red-orange for highlighted warning clause.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/16_slack_lock_in_20260130_203122.png"
+      }
+    },
+    "post_17_295_gaps_average": {
+      "title": "295 Identity Gaps (Average)",
+      "date": "2026-02-10",
+      "visual_type": "Distribution chart",
+      "content": "Across 27 organizations: Average: 295 identity and access gaps. Best: 87 gaps. Worst: 1,008 gaps. Organizations with more PLG tools had more gaps.",
+      "selected": "custom_3",
+      "selected_concept": "Org Comparison Cards",
+      "selected_description": "Three organization cards/profiles displayed side by side. LEFT card: 'Best' label, shows 87 gaps (emerald, small number, checkmark). CENTER card: 'Average' label, shows 295 gaps (rose, medium size, highlighted). RIGHT card: 'Worst' label, shows 1,008 gaps (red-orange, large alarming number, warning). Each card is like a company profile snapshot. Bottom message: 'Where does your organization fall?' IT admin looking at the cards comparing. Clean card layout, warm beige background.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/17_295_gaps_average_20260130_203203.png"
+      }
+    },
+    "post_18_16_apps_no_automation": {
+      "title": "16 Apps Without Automation (Average)",
+      "date": "2026-02-11",
+      "visual_type": "ROI comparison",
+      "content": "The average mid-market organization has 16 apps lacking SCIM automation. That creates $192K-$341K in annual hidden costs. Stitchflow at <$5K per app = <$80K for all 16.",
+      "selected": 2,
+      "selected_concept": "Cost Iceberg",
+      "selected_description": "Iceberg with visible tip showing 16 app icons. Massive underwater portion labeled '$192K-$341K hidden costs'. IT admin in boat above. Rose for hidden costs, blue for water. Warning visualization.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/18_16_apps_no_automation_20260130_203336.png"
+      }
+    },
+    "post_19_70_30_split": {
+      "title": "The 70/30 Split",
+      "date": "2026-02-23",
+      "visual_type": "Pie/Venn diagram",
+      "content": "Your IdP handles about 70% of your apps - the ones with native SCIM. The other 30%? That's where Stitchflow lives. We close the last mile of identity automation.",
+      "selected": 2,
+      "selected_concept": "Bridge Extension",
+      "selected_description": "70% of a bridge built solidly (IdP, blue). 30% gap at the end. Stitchflow as the bridge extension completing the span. IT admin walking across completed bridge. Emerald for Stitchflow section.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/19_70_30_split_20260130_203436.png"
+      }
+    },
+    "post_20_works_with_idp": {
+      "title": "Works With Your Existing IdP",
+      "date": "2026-02-27",
+      "visual_type": "Integration icons",
+      "content": "Stitchflow works with Okta, Entra, or Google Workspace. You assign users and groups in your IdP. We sync them to apps that don't support SCIM.",
+      "selected": 3,
+      "selected_concept": "Same Workflow",
+      "selected_description": "IT admin at familiar IdP dashboard (Okta/Entra/Google). Arrow showing assignment flowing through Stitchflow to non-SCIM apps. 'Your workflow \u2192 Our sync' message. Blue for IdP, emerald for Stitchflow.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/20_works_with_idp_20260130_203503.png"
+      }
+    },
+    "post_21_less_than_5k": {
+      "title": "Less Than $5K Per App",
+      "date": "2026-02-28",
+      "visual_type": "Price ladder",
+      "content": "Manual management: $12K/app/year. Enterprise upgrades: 2-5x your current plan. Stitchflow: <$5K/app/year. 60% cheaper than operational cost you're already paying.",
+      "selected": 1,
+      "selected_concept": "Three-Step Ladder",
+      "selected_description": "Vertical ladder with three steps at different heights. Top: 'Enterprise 2-5x' (rose, highest). Middle: 'Manual $12K' (gray). Bottom: 'Stitchflow <$5K' (emerald, lowest). IT admin on bottom step. '60% savings' callout.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/21_less_than_5k_20260130_203541.png"
+      }
+    },
+    "post_22_the_math": {
+      "title": "The Math",
+      "date": "2026-03-01",
+      "visual_type": "3-option table",
+      "content": "Approach: Pay SCIM Tax: $700K+ (8 apps). Stay Manual: $192K+ (16 apps). Stitchflow: <$80K (16 apps). That's not a software decision. It's arithmetic.",
+      "selected": 3,
+      "selected_concept": "Race Finish",
+      "selected_description": "Three lanes in a race. SCIM Tax lane (rose) ends in $700K wall. Manual lane (gray) ends at $192K. Stitchflow lane (emerald) crosses finish at <$80K. IT admin at Stitchflow finish. Victory pose.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/22_the_math_20260130_203610.png"
+      }
+    }
+  },
+  "progress": {
+    "total": 22,
+    "completed": 22,
+    "current": null
+  },
+  "notes": "All 22 single images generated successfully."
+}

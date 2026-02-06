@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Runtime data (persisted jobs, etc.) - top level only
+/data/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store

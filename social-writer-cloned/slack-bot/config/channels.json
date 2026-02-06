@@ -1,0 +1,17 @@
+{
+  "marketing_feed": {
+    "name": "#marketing-feed",
+    "id": null,
+    "description": "Where Zap posts live social media links"
+  },
+  "social_boost": {
+    "name": "#social-boost",
+    "id": null,
+    "description": "Where bot posts canonical boost messages"
+  },
+  "test_social_boost": {
+    "name": "#test-social-boost",
+    "id": null,
+    "description": "For testing during development"
+  }
+}

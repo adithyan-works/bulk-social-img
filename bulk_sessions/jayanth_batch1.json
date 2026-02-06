@@ -1,0 +1,402 @@
+{
+  "task": "Jayanth (Growth) LinkedIn Single Images - Batch 1",
+  "created": "2026-02-02T10:00:00Z",
+  "updated": "2026-02-03T14:42:00Z",
+  "status": "completed",
+  "personality": "jayanth-growth",
+  "platform": "linkedin",
+  "items": {
+    "post_01": {
+      "title": "$12,000 Per App Per Year",
+      "date": "2026-01-30",
+      "content_summary": "Manual provisioning costs $12K/app/year. 15 apps = $180K annually.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "Stacked Bills",
+          "description": "A vertical stack of money bills, each bill labeled \"$12,000\" with an app icon. Stack grows taller showing 5, 10, 15 apps. Final stack labeled \"$180,000/year\". Clean, minimal - no character."
+        },
+        {
+          "num": 2,
+          "concept": "Price Tag per App",
+          "description": "15 hanging price tags in a row, each showing \"$12K\". Below them, a single large tag shows the total: \"$180,000/year\". Text at top: \"The hidden cost of manual provisioning\""
+        },
+        {
+          "num": 3,
+          "concept": "The Invoice Nobody Sees",
+          "description": "A stylized invoice/receipt showing line items: \"IT Labor: $X\", \"Orphaned Licenses: $X\", \"Compliance Gaps: $X\", TOTAL: $12,000/app/year. Footer text: \"\u00d715 apps = $180,000\""
+        }
+      ],
+      "selected": 3,
+      "selected_concept": "The Invoice Nobody Sees",
+      "selected_description": "A stylized invoice/receipt showing line items: \"IT Labor: $X\", \"Orphaned Licenses: $X\", \"Compliance Gaps: $X\", TOTAL: $12,000/app/year. Footer text: \"\u00d715 apps = $180,000\"",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/jan30_01_invoice-nobody-sees_20260203_145309.png"
+      }
+    },
+    "post_03": {
+      "title": "SCIM Still Paywalled",
+      "date": "2026-02-01",
+      "content_summary": "SSO became table stakes. MFA became table stakes. SCIM? Still paywalled. 42% lock it, 57% never built.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "Evolution Timeline",
+          "description": "Horizontal timeline showing three milestones: 2010s: \"SSO\" with checkmark (table stakes), 2015s: \"MFA\" with checkmark (table stakes), 2025: \"SCIM\" with padlock (still paywalled). Text: \"When does the industry stop accepting this?\""
+        },
+        {
+          "num": 2,
+          "concept": "Three Doors",
+          "description": "Three doors side by side: Door 1: \"SSO\" - wide open, green checkmark. Door 2: \"MFA\" - wide open, green checkmark. Door 3: \"SCIM\" - locked with chain, red padlock. Text: \"One of these is still treated as a luxury\""
+        },
+        {
+          "num": 3,
+          "concept": "The Velvet Rope",
+          "description": "A velvet rope barrier (like at a nightclub). On the accessible side: SSO and MFA icons with \"TABLE STAKES\" label. Behind the rope: SCIM icon with bouncer and \"ENTERPRISE ONLY\" sign. 42% and 57% stats as small callouts."
+        }
+      ],
+      "selected": 1,
+      "selected_concept": "Evolution Timeline",
+      "selected_description": "Horizontal timeline showing three milestones: 2010s: \"SSO\" with checkmark (table stakes), 2015s: \"MFA\" with checkmark (table stakes), 2025: \"SCIM\" with padlock (still paywalled). Text: \"When does the industry stop accepting this?\"",
+      "status": "pending",
+      "outputs": {
+        "linkedin": "generated_images/feb01_03_evolution-timeline_20260203_145309.png"
+      }
+    },
+    "post_04": {
+      "title": "Enterprise = Ransom",
+      "date": "2026-02-02",
+      "content_summary": "Enterprise upgrades are ransom payments. GitHub $4 vs $21 for SCIM. Same product, identity management attached.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "Ransom Note Style",
+          "description": "A stylized ransom note (magazine cutout letters aesthetic) that reads: \"PAY $21/user OR DO IT MANUALLY\" with GitHub logo. Below in clean text: \"Same code. Same features. Just with SCIM.\""
+        },
+        {
+          "num": 2,
+          "concept": "Price Gun",
+          "description": "A retail price gun showing two price stickers: Original: \"$4/user\" (crossed out), New: \"$21/user\". Label: \"GitHub + SCIM\". Text: \"5.25x markup for the same product\""
+        },
+        {
+          "num": 3,
+          "concept": "The Hostage",
+          "description": "A simple icon of \"SCIM\" feature behind bars/cage. A speech bubble from vendor says \"Upgrade to Enterprise to unlock.\" Price contrast shown: $4 \u2192 $21. Headline: \"That's not a premium feature. That's leverage.\""
+        }
+      ],
+      "selected": 2,
+      "selected_concept": "Price Gun",
+      "selected_description": "A retail price gun showing two price stickers: Original: \"$4/user\" (crossed out), New: \"$21/user\". Label: \"GitHub + SCIM\". Text: \"5.25x markup for the same product\"",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/feb02_04_price-gun_20260203_145350.png"
+      }
+    },
+    "post_07": {
+      "title": "9 Out of 721",
+      "date": "2026-02-05",
+      "content_summary": "Only 9 apps out of 721 include SCIM on base tier. 42% built it and locked it, 57% never built.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "The Needle in Haystack",
+          "description": "Giant number \"721\" with tiny highlighted \"9\" inside it. Visual shows the extreme ratio. Text: \"Apps that include SCIM on base tier\""
+        },
+        {
+          "num": 2,
+          "concept": "Pie Chart Reality",
+          "description": "Pie chart showing: 57% gray: \"Never built SCIM\", 42% orange: \"Built it, locked it\", 1.2% green (tiny sliver): \"Included on base tier (9 apps)\". Headline: \"The SCIM landscape\""
+        },
+        {
+          "num": 3,
+          "concept": "The Lineup",
+          "description": "721 tiny app icons in a grid. Only 9 are highlighted/colored. Rest are grayed out. Text: \"Find the 9 apps that include SCIM for free.\" Subtext: \"This isn't a gap in the market. This is the market working as designed.\""
+        }
+      ],
+      "selected": 2,
+      "selected_concept": "Pie Chart Reality",
+      "selected_description": "Pie chart showing: 57% gray: \"Never built SCIM\", 42% orange: \"Built it, locked it\", 1.2% green (tiny sliver): \"Included on base tier (9 apps)\". Headline: \"The SCIM landscape\"",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/feb05_07_pie-chart-reality_20260203_145447.png"
+      }
+    },
+    "post_08": {
+      "title": "Okta Only Automates 60-70%",
+      "date": "2026-02-06",
+      "content_summary": "\"We have Okta\" - actually only 60-70% automated. 30-40% is browser tabs and spreadsheets.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "The Fine Print",
+          "description": "Warranty doc: Big 'FULLY AUTOMATED' text, fine print: '*60-70% of apps only. Browser tabs not included.'"
+        },
+        {
+          "num": 2,
+          "concept": "The Coverage Map",
+          "description": "Cell coverage map style - green zones (Okta works), red dead zones (manual apps)"
+        },
+        {
+          "num": 3,
+          "concept": "The Autopilot Lie",
+          "description": "Car dashboard showing 'Autopilot: 65%' with hands still required on wheel for 35%"
+        },
+        {
+          "num": 4,
+          "concept": "The Report Card",
+          "description": "School report card: 'Okta Coverage' grade C- (65%), list of apps with Pass/Fail marks"
+        }
+      ],
+      "selected": 3,
+      "selected_concept": "The Autopilot Lie",
+      "selected_description": "Car dashboard showing 'Autopilot: 65%' with hands still required on wheel for 35%",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/feb06_08_the-autopilot-lie_20260203_145801.png"
+      }
+    },
+    "post_09": {
+      "title": "GitHub 5.25x Markup",
+      "date": "2026-02-07",
+      "content_summary": "GitHub $4 vs $21 for SCIM. Same repo, same PRs. SCIM is open standard from 2011.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "Side-by-Side Receipt",
+          "description": "Two receipts side by side: Left: \"GitHub Free - $4/user\" with feature list. Right: \"GitHub Enterprise - $21/user\" with same feature list + \"SCIM\" highlighted. Text: \"Spot the $17 difference\""
+        },
+        {
+          "num": 2,
+          "concept": "The Multiplier",
+          "description": "Large \"5.25\u00d7\" in the center. Above it: \"$4\" (original). Below it: \"$21\" (with SCIM). GitHub logo. Text: \"The SCIM markup on an open standard from 2011\""
+        },
+        {
+          "num": 3,
+          "concept": "Same Codebase, Different Price",
+          "description": "A code repository icon split down the middle: Left half: \"$4/user\", Right half: \"$21/user\". The icon is identical on both sides. Text: \"Same pull requests. Same CI/CD. Different price for identity management.\""
+        }
+      ],
+      "selected": 1,
+      "selected_concept": "Side-by-Side Receipt",
+      "selected_description": "Two receipts side by side: Left: \"GitHub Free - $4/user\" with feature list. Right: \"GitHub Enterprise - $21/user\" with same feature list + \"SCIM\" highlighted. Text: \"Spot the $17 difference\"",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/feb07_09_side-by-side-receipt_20260203_145848.png"
+      }
+    },
+    "post_10": {
+      "title": "101 Hours = Hidden Salary",
+      "date": "2026-02-08",
+      "content_summary": "101 hours per app per year. 2.5 weeks full-time. 16 apps = 1,616 hours = 0.78 FTE.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "Time Clock",
+          "description": "Giant punch clock showing \"101 HOURS\" per year per app. Below it: calculator showing \"\u00d716 apps = 1,616 hours = 0.78 FTE\""
+        },
+        {
+          "num": 2,
+          "concept": "Salary Slip",
+          "description": "A payroll/salary slip styled graphic: Employee: \"Manual Provisioning\", Hours: 1,616/year, Role: \"Data Entry\", Status: \"Hidden from headcount\". Text: \"You're paying a salary you never approved\""
+        },
+        {
+          "num": 3,
+          "concept": "The Ghost Employee",
+          "description": "An empty office chair with a nameplate reading \"Manual Provisioning - 0.78 FTE\". Desk has spreadsheets and browser tabs floating above it. Text: \"This role exists in every IT team. It's just not on the org chart.\""
+        }
+      ],
+      "selected": 2,
+      "selected_concept": "Salary Slip",
+      "selected_description": "A payroll/salary slip styled graphic: Employee: \"Manual Provisioning\", Hours: 1,616/year, Role: \"Data Entry\", Status: \"Hidden from headcount\". Text: \"You're paying a salary you never approved\"",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/feb08_10_salary-slip_20260203_145943.png"
+      }
+    },
+    "post_11": {
+      "title": "SCIM Tax = Second Scandal",
+      "date": "2026-02-09",
+      "content_summary": "SCIM Tax is second SaaS pricing scandal after \"seats\". Same codebase, just gated. HubSpot same platform, 4x price.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "Two Headlines",
+          "description": "Newspaper front page style with two headlines: \"SaaS PRICING SCANDAL #1: Per-Seat Pricing\", \"SaaS PRICING SCANDAL #2: The SCIM Tax\". Subheadline: \"Same features. Premium prices. Because they can.\""
+        },
+        {
+          "num": 2,
+          "concept": "The Gate",
+          "description": "A feature (SCIM) sitting behind a literal gate/turnstile. Sign reads: \"Pay 4x to enter\". Same feature visible on other side for free (crossed out). Text: \"It's not about cost. It's about leverage.\""
+        },
+        {
+          "num": 3,
+          "concept": "The Identical Twins",
+          "description": "Two identical product boxes side by side: Box 1: \"HubSpot\" - $20/user, Box 2: \"HubSpot + SCIM\" - $80/user. A magnifying glass shows they're the same inside. Text: \"Hot take: The pricing isn't based on cost. It's based on what you'll pay.\""
+        }
+      ],
+      "selected": 1,
+      "selected_concept": "Two Headlines",
+      "selected_description": "Newspaper front page style with two headlines: \"SaaS PRICING SCANDAL #1: Per-Seat Pricing\", \"SaaS PRICING SCANDAL #2: The SCIM Tax\". Subheadline: \"Same features. Premium prices. Because they can.\"",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/feb09_11_two-headlines_20260203_150032.png"
+      }
+    },
+    "post_13": {
+      "title": "December 23rd Layoffs",
+      "date": "2026-02-11",
+      "content_summary": "Layoffs hit. 47 people, 18 apps each, 12 don't connect to IdP. 564 accounts to disable manually. 8 hours. Holiday break was at 5pm.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "The Last One Out",
+          "description": "Dark office, single desk lamp on, screen glow. Sticky note: '564 accounts. 8 hours. Merry Christmas.'"
+        },
+        {
+          "num": 2,
+          "concept": "Two Timelines",
+          "description": "Split: What SHOULD happen (5pm holiday starts) vs What DID happen (5pm-midnight offboarding)"
+        },
+        {
+          "num": 3,
+          "concept": "The Out of Office",
+          "description": "Auto-reply being typed then deleted repeatedly - person couldn't leave"
+        },
+        {
+          "num": 4,
+          "concept": "The Holiday Card",
+          "description": "Ironic holiday card: 'Happy Holidays' outside, inside: '564 accounts, 8 hours, Dec 23rd'"
+        }
+      ],
+      "selected": 4,
+      "selected_concept": "The Holiday Card",
+      "selected_description": "Ironic holiday card: 'Happy Holidays' outside, inside: '564 accounts, 8 hours, Dec 23rd'",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/feb11_13_the-holiday-card_20260203_150321.png"
+      }
+    },
+    "post_14": {
+      "title": "1,125 Hours Math",
+      "date": "2026-02-12",
+      "content_summary": "\"Manual provisioning isn't expensive\" - 10-15 min per user per app. 500 people, 15% turnover, 15 apps = 1,125 hours = half-time employee.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "The Calculator",
+          "description": "Giant calculator showing the math: 500 employees \u00d7 15% turnover = 75 users, \u00d7 15 apps \u00d7 15 min \u00d7 2 (on + off), = 1,125 hours, = 0.5 FTE. Text: \"A few minutes adds up to a half-time employee\""
+        },
+        {
+          "num": 2,
+          "concept": "Stacked Minutes",
+          "description": "Tiny clock icons (representing minutes) stacking up into a massive tower. At the base: \"10-15 minutes per user per app\". At the top: \"1,125 hours/year\". Visual shows scale of accumulation."
+        },
+        {
+          "num": 3,
+          "concept": "The Job Posting",
+          "description": "A mock job listing: Role: \"Manual Provisioning Specialist\", Hours: 1,125/year (half-time), Responsibilities: \"Adding users. Removing users. Checking access. Fixing mistakes.\", Salary: Hidden in IT budget. Text: \"You're already paying for this role. You just didn't post it.\""
+        }
+      ],
+      "selected": 3,
+      "selected_concept": "The Job Posting",
+      "selected_description": "A mock job listing: Role: \"Manual Provisioning Specialist\", Hours: 1,125/year (half-time), Responsibilities: \"Adding users. Removing users. Checking access. Fixing mistakes.\", Salary: Hidden in IT budget. Text: \"You're already paying for this role. You just didn't post it.\"",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/feb12_14_the-job-posting_20260203_150435.png"
+      }
+    },
+    "post_15": {
+      "title": "Spreadsheet Isn't the Problem",
+      "date": "2026-02-13",
+      "content_summary": "Your spreadsheet tracking manual offboarding isn't the problem. 98.8% of apps don't have SCIM or paywall it. Blame the vendors.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "Symptom vs Disease",
+          "description": "Split image: Left: Spreadsheet with label \"SYMPTOM\". Right: Wall of vendor logos with label \"DISEASE\". Text: \"Don't blame your workaround. Blame who made it necessary.\""
+        },
+        {
+          "num": 2,
+          "concept": "The Accusation",
+          "description": "A finger pointing at a spreadsheet (crossed out - \"NOT THE PROBLEM\"). Arrow redirects to: \"98.8% of apps without SCIM\" (THE PROBLEM)."
+        },
+        {
+          "num": 3,
+          "concept": "The Hero Spreadsheet",
+          "description": "A spreadsheet wearing a tiny cape. Speech bubble: \"I'm not the villain here.\" Below: vendor logos behind bars. Text: \"Your workaround is clever. It's also necessary because vendors decided automation is a premium feature.\""
+        }
+      ],
+      "selected": 3,
+      "selected_concept": "The Hero Spreadsheet",
+      "selected_description": "A spreadsheet wearing a tiny cape. Speech bubble: \"I'm not the villain here.\" Below: vendor logos behind bars. Text: \"Your workaround is clever. It's also necessary because vendors decided automation is a premium feature.\"",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/feb13_15_the-hero-spreadsheet_20260203_150618.png"
+      }
+    },
+    "post_16": {
+      "title": "Browser Bookmarks = Provisioning Gap",
+      "date": "2026-02-14",
+      "content_summary": "Count your admin console bookmarks. Each = 101 hours IT time, $12K hidden cost. Run the math.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "Bookmark Folder",
+          "description": "A browser bookmark folder labeled \"Admin Consoles\" expanded to show: HubSpot, Figma, GitHub, Notion, etc. Each bookmark has a price tag: \"$12K\". Folder total at bottom."
+        },
+        {
+          "num": 2,
+          "concept": "The Equation",
+          "description": "Visual equation: \ud83d\udd16 (bookmark icon) = 101 hours = $12,000. \"Count your bookmarks. Multiply. That's your provisioning gap.\""
+        },
+        {
+          "num": 3,
+          "concept": "The Folder That Costs Six Figures",
+          "description": "A browser window with bookmark bar. One folder is glowing/highlighted: \"Admin Consoles (15)\". A calculator next to it shows: \"15 \u00d7 $12K = $180,000/year\". Text: \"Most IT teams know this folder exists. Few have calculated what it costs.\""
+        }
+      ],
+      "selected": 1,
+      "selected_concept": "Bookmark Folder",
+      "selected_description": "A browser bookmark folder labeled \"Admin Consoles\" expanded to show: HubSpot, Figma, GitHub, Notion, etc. Each bookmark has a price tag: \"$12K\". Folder total at bottom.",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/feb14_16_bookmark-folder_20260203_150721.png"
+      }
+    },
+    "post_18": {
+      "title": "What If SCIM = Table Stakes?",
+      "date": "2026-02-16",
+      "content_summary": "What if SCIM became standard like SSO? SSO is table stakes now. SCIM is 13 years old, still treated as luxury.",
+      "options": [
+        {
+          "num": 1,
+          "concept": "The Timeline Question",
+          "description": "Timeline showing SSO becoming table stakes (past). Then a question mark at present day with SCIM. Text: \"SSO is standard. Nobody charges 3x for login anymore. When does SCIM follow?\""
+        },
+        {
+          "num": 2,
+          "concept": "Two Standards",
+          "description": "Side by side: SSO icon: \"2025: Table stakes, included free\". SCIM icon: \"2025: Still paywalled, still 'premium'\". Below: \"Both are open standards. One is 'luxury' by choice.\""
+        },
+        {
+          "num": 3,
+          "concept": "The 13-Year Wait",
+          "description": "A birthday cake with \"13\" candles and \"SCIM\" written on it. The cake is behind a velvet rope with \"ENTERPRISE ONLY\" sign. Text: \"The technology is 13 years old. The only thing keeping it 'premium' is the decision to charge for it.\""
+        }
+      ],
+      "selected": 3,
+      "selected_concept": "The 13-Year Wait",
+      "selected_description": "A birthday cake with \"13\" candles and \"SCIM\" written on it. The cake is behind a velvet rope with \"ENTERPRISE ONLY\" sign. Text: \"The technology is 13 years old. The only thing keeping it 'premium' is the decision to charge for it.\"",
+      "status": "completed",
+      "outputs": {
+        "linkedin": "generated_images/feb16_18_the-13-year-wait_20260203_150855.png"
+      }
+    }
+  },
+  "progress": {
+    "total": 13,
+    "completed": 13,
+    "current": "post_03"
+  }
+}

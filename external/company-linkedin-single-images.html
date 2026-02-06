@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company LinkedIn Single Image Posts - Review</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+            color: #2d201d;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+        }
+        .post-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+            gap: 30px;
+        }
+        .post-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .post-header {
+            background: #2d201d;
+            color: white;
+            padding: 12px 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .post-number {
+            font-weight: bold;
+            font-size: 18px;
+        }
+        .post-date {
+            font-size: 14px;
+            opacity: 0.8;
+        }
+        .post-title {
+            background: #f7f5f2;
+            padding: 10px 16px;
+            font-weight: 600;
+            color: #2d201d;
+            border-bottom: 1px solid #e5e0db;
+        }
+        .post-image {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .post-caption {
+            padding: 16px;
+            font-size: 14px;
+            color: #444;
+            max-height: 250px;
+            overflow-y: auto;
+            background: #fafafa;
+            border-top: 1px solid #eee;
+        }
+        .post-caption p {
+            white-space: pre-wrap;
+        }
+        .week-divider {
+            grid-column: 1 / -1;
+            background: #72a5cf;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .visual-type {
+            background: #618d57;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            margin-left: 8px;
+        }
+        .stats-bar {
+            background: #f7f5f2;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        .stat {
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 32px;
+            font-weight: bold;
+            color: #2d201d;
+        }
+        .stat-label {
+            font-size: 14px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Stitchflow Company LinkedIn Posts - Single Images</h1>
+        <p class="subtitle">22 single-image posts for review (excludes carousels and videos)</p>
+
+        <div class="stats-bar">
+            <div class="stat">
+                <div class="stat-number">22</div>
+                <div class="stat-label">Single Images</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">Jan 22 - Mar 1</div>
+                <div class="stat-label">Date Range</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">6</div>
+                <div class="stat-label">Weeks</div>
+            </div>
+        </div>
+
+        <div class="post-grid">
+            <!-- Week 1: Jan 22-26 -->
+            <div class="week-divider">Week 1: Jan 22-26</div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #1 <span class="visual-type">Table visual</span></span>
+                    <span class="post-date">Jan 22</span>
+                </div>
+                <div class="post-title">The Pricing Multipliers</div>
+                <img src="../from_figma/02.02.2026/jan 22.png" alt="The Pricing Multipliers" class="post-image">
+                <div class="post-caption">
+                    <p>The Pricing Multipliers
+What vendors charge to unlock SCIM:
+App: Multiplier
+GitHub: 5.25x
+HubSpot: 4.0x
+Figma: 3.4x
+Dropbox: 3-5x
+Slack: 2.2x
+
+For a 1,000-person company, the combined SCIM Tax exceeds $700,000/year.
+
+Stitchflow delivers the same automation for <$5K per app. No enterprise upgrades. No 3x markups.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #2 <span class="visual-type">Hero stat</span></span>
+                    <span class="post-date">Jan 23</span>
+                </div>
+                <div class="post-title">$12,000 Per App Per Year</div>
+                <img src="../from_figma/02.02.2026/jan 23.png" alt="$12,000 Per App Per Year" class="post-image">
+                <div class="post-caption">
+                    <p>$12,000 Per App Per Year
+What does it cost to manage an app without SCIM?
+
+Based on data from 27 organizations:
+- License waste: $3,925/app/year
+- IT labor: $6,088/app/year (101 hours)
+- Compliance gaps: $1,741/app/year
+- Total: ~$12,000/app/year
+
+Stitchflow costs less than $5,000 per app per year.
+60% cheaper than the operational cost you're already paying.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #3 <span class="visual-type">Time metric</span></span>
+                    <span class="post-date">Jan 24</span>
+                </div>
+                <div class="post-title">101 Hours Per App</div>
+                <img src="../from_figma/02.02.2026/jan 24.png" alt="101 Hours Per App" class="post-image">
+                <div class="post-caption">
+                    <p>101 Hours Per App
+Where does IT time actually go when there's no SCIM?
+
+- Provisioning new users
+- Deprovisioning departures
+- Access reviews and audits
+- Firefighting interrupts
+- Error correction
+
+101 hours per app per year. 2.5 weeks of full-time work per app.
+
+Stitchflow gives your team those 101 hours back. Per app. Every year.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #4 <span class="visual-type">Bar chart</span></span>
+                    <span class="post-date">Jan 25</span>
+                </div>
+                <div class="post-title">The Labor-Intensive Outliers</div>
+                <img src="../from_figma/02.02.2026/jan 25.png" alt="The Labor-Intensive Outliers" class="post-image">
+                <div class="post-caption">
+                    <p>The Labor-Intensive Outliers
+Not every app costs 101 hours. Some cost twice that.
+
+App: IT Hours/Year
+Freshservice: 233
+Gainsight: 242
+ClickUp: 217
+Monday.com: 190
+ADP: 136
+
+Gainsight alone = 6 full work weeks managing one app.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #5 <span class="visual-type">Checkmark list</span></span>
+                    <span class="post-date">Jan 26</span>
+                </div>
+                <div class="post-title">The 8 Apps That Do It Right</div>
+                <img src="../from_figma/02.02.2026/jan 26.png" alt="The 8 Apps That Do It Right" class="post-image">
+                <div class="post-caption">
+                    <p>The 8 Apps That Do It Right
+Most vendors paywall SCIM. These 8 include it on their base tier:
+
+1. Ramp (free tier)
+2. 15Five
+3. HiBob
+4. AWS IAM Identity Center
+5. Tableau Cloud
+6. Netskope
+7. Klaviyo
+8. NinjaRMM
+
+For these 8, use native SCIM - you're already paying for it.
+For the other 544 apps in our database, there's Stitchflow.</p>
+                </div>
+            </div>
+
+            <!-- Week 2: Jan 27 - Feb 1 -->
+            <div class="week-divider">Week 2: Jan 27 - Feb 1</div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #6 <span class="visual-type">Hero number</span></span>
+                    <span class="post-date">Jan 27</span>
+                </div>
+                <div class="post-title">The Worst Case: $1.34M</div>
+                <img src="../from_figma/02.02.2026/jan 27.png" alt="The Worst Case: $1.34M" class="post-image">
+                <div class="post-caption">
+                    <p>The Worst Case: $1.34M
+Across 27 organizations, we found one outlier:
+
+- 1,008 identity gaps
+- $565K in unused licenses
+- 8,895 IT hours per year
+- $1.34M in total annual impact
+
+One 1,000-person company. 43 apps without automation.
+This is the problem Stitchflow exists to solve.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #7 <span class="visual-type">Split viz</span></span>
+                    <span class="post-date">Jan 28</span>
+                </div>
+                <div class="post-title">422 Identity Gaps - With Okta Deployed</div>
+                <img src="../from_figma/02.02.2026/jan 28.png" alt="422 Identity Gaps - With Okta Deployed" class="post-image">
+                <div class="post-caption">
+                    <p>422 Identity Gaps - With Okta Deployed
+You bought Okta. You centralized identity. You invested in lifecycle management.
+
+Across our customer base, Okta-enabled organizations still have an average of 422 identity and access gaps.
+
+Not because Okta failed - but because Okta only governs what's connected to it.
+
+70% Okta. 30% Stitchflow. 100% coverage.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #8 <span class="visual-type">Ranked table</span></span>
+                    <span class="post-date">Jan 29</span>
+                </div>
+                <div class="post-title">Orphaned Accounts by App</div>
+                <img src="../from_figma/02.02.2026/jan 29.png" alt="Orphaned Accounts by App" class="post-image">
+                <div class="post-caption">
+                    <p>Orphaned Accounts by App
+How many ex-employees still have access?
+
+App: Orphaned Accounts (per 500 employees)
+ADP: 52
+ClickUp: 50
+Salesforce: 23
+Freshservice: 19
+
+ADP - the payroll system handling sensitive employee data - has the highest orphan rate in our database.
+
+When someone leaves in your IdP, how long until they're removed from these apps?</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #9 <span class="visual-type">3-tier comparison</span></span>
+                    <span class="post-date">Jan 30</span>
+                </div>
+                <div class="post-title">The Sales Stack Cost</div>
+                <img src="../from_figma/02.02.2026/jan 30.png" alt="The Sales Stack Cost" class="post-image">
+                <div class="post-caption">
+                    <p>The Sales Stack Cost
+Sales tools hold your most sensitive data. They have the highest turnover.
+
+For a 1,000-person company:
+- Manual management: $235,000/year
+- Enterprise upgrades for SCIM: $1.1M/year
+- Stitchflow: ~$40,000/year (8 apps)
+
+At $80K base comp, the manual cost is 3 sales reps you're not hiring.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #10 <span class="visual-type">Ironic contrast</span></span>
+                    <span class="post-date">Jan 31</span>
+                </div>
+                <div class="post-title">DevOps: The Irony of Security Tools</div>
+                <img src="../from_figma/02.02.2026/jan 31.png" alt="DevOps: The Irony of Security Tools" class="post-image">
+                <div class="post-caption">
+                    <p>DevOps: The Irony of Security Tools
+
+Tool: SCIM Status
+GitHub: Enterprise only ($21/user)
+GitLab: Included on Premium ($29/user)
+CircleCI: None
+Terraform Cloud: None
+Snyk: None
+
+Snyk - a tool that scans your code for vulnerabilities - can't automate its own user access.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #11 <span class="visual-type">Bold callout</span></span>
+                    <span class="post-date">Feb 1</span>
+                </div>
+                <div class="post-title">AI Coding Tools: 100% Paywall SCIM</div>
+                <img src="../from_figma/02.02.2026/feb 1.png" alt="AI Coding Tools: 100% Paywall SCIM" class="post-image">
+                <div class="post-caption">
+                    <p>AI Coding Tools: 100% Paywall SCIM
+
+Claude Code, Cursor, GitHub Copilot, Windsurf, Replit - all require Enterprise for SCIM. No exceptions.
+
+These tools have access to your source code. The manual management cost for a 200-person engineering team exceeds $63K/year.
+
+When engineers leave, how fast can you revoke access?</p>
+                </div>
+            </div>
+
+            <!-- Week 3: Feb 3-7 -->
+            <div class="week-divider">Week 3: Feb 3-7</div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #12 <span class="visual-type">Price comparison</span></span>
+                    <span class="post-date">Feb 3</span>
+                </div>
+                <div class="post-title">Figma: 3.4x Markup</div>
+                <img src="../from_figma/02.02.2026/feb 3.png" alt="Figma: 3.4x Markup" class="post-image">
+                <div class="post-caption">
+                    <p>Figma: 3.4x Markup
+
+Figma Professional: $16/user/month
+Figma Organization (for SCIM): $55/user/month
+
+For 100 designers: $46,800/year in additional cost.
+
+"We built an entire internal tool just to track who has Figma access." - Platform Engineer, Reddit
+
+Stitchflow delivers Figma provisioning on your current plan. <$5K/year.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #13 <span class="visual-type">Problem/solution</span></span>
+                    <span class="post-date">Feb 4</span>
+                </div>
+                <div class="post-title">QuickBooks: No SAML, No SCIM</div>
+                <img src="../from_figma/02.02.2026/feb 4.png" alt="QuickBooks: No SAML, No SCIM" class="post-image">
+                <div class="post-caption">
+                    <p>QuickBooks: No SAML, No SCIM
+
+The most widely used accounting software in America doesn't support SAML or SCIM at any price.
+
+The tool handling your company's finances has 2005-era identity management.
+
+Stitchflow automates QuickBooks provisioning. Users sync from your IdP. Access is revoked automatically when people leave.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #14 <span class="visual-type">Before/after</span></span>
+                    <span class="post-date">Feb 5</span>
+                </div>
+                <div class="post-title">Gusto: The JIT Trap</div>
+                <img src="../from_figma/02.02.2026/feb 5.png" alt="Gusto: The JIT Trap" class="post-image">
+                <div class="post-caption">
+                    <p>Gusto: The JIT Trap
+
+Gusto has Just-In-Time provisioning - accounts are created automatically on first login.
+
+But no automated deprovisioning.
+
+Employees get created automatically. They never get removed automatically.
+
+Stitchflow adds the deprovisioning Gusto doesn't provide.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #15 <span class="visual-type">Feature comparison</span></span>
+                    <span class="post-date">Feb 6</span>
+                </div>
+                <div class="post-title">Notion: SSO Without SCIM</div>
+                <img src="../from_figma/02.02.2026/feb 6.png" alt="Notion: SSO Without SCIM" class="post-image">
+                <div class="post-caption">
+                    <p>Notion: SSO Without SCIM
+
+Notion Business ($20/user/month) includes SAML SSO.
+SCIM? Enterprise only.
+
+You can authenticate users. You just can't provision them automatically.
+
+Stitchflow delivers Notion provisioning on Business tier. <$5K/year.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #16 <span class="visual-type">Price + lock</span></span>
+                    <span class="post-date">Feb 7</span>
+                </div>
+                <div class="post-title">Slack: The Permanent Lock-In</div>
+                <img src="../from_figma/02.02.2026/feb 7.png" alt="Slack: The Permanent Lock-In" class="post-image">
+                <div class="post-caption">
+                    <p>Slack: The Permanent Lock-In
+
+Slack Pro: $8.75/user
+Slack Enterprise Grid: $19/user
+
+The catch: Once you upgrade, you can never downgrade. Ever.
+
+Stitchflow delivers Slack provisioning on Pro tier. No Grid upgrade. No permanent lock-in.</p>
+                </div>
+            </div>
+
+            <!-- Week 4: Feb 10-11 -->
+            <div class="week-divider">Week 4: Feb 10-11</div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #17 <span class="visual-type">Distribution chart</span></span>
+                    <span class="post-date">Feb 10</span>
+                </div>
+                <div class="post-title">295 Identity Gaps (Average)</div>
+                <img src="../from_figma/02.02.2026/feb 10.png" alt="295 Identity Gaps (Average)" class="post-image">
+                <div class="post-caption">
+                    <p>295 Identity Gaps (Average)
+
+Across 27 organizations:
+Average: 295 identity and access gaps
+Best: 87 gaps
+Worst: 1,008 gaps
+
+Headcount didn't explain the difference. App mix did.
+
+Organizations with more PLG tools had more gaps. The tools designed for easy adoption are the hardest to govern.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #18 <span class="visual-type">ROI comparison</span></span>
+                    <span class="post-date">Feb 11</span>
+                </div>
+                <div class="post-title">16 Apps Without Automation (Average)</div>
+                <img src="../from_figma/02.02.2026/feb 11.png" alt="16 Apps Without Automation (Average)" class="post-image">
+                <div class="post-caption">
+                    <p>16 Apps Without Automation (Average)
+
+The average mid-market organization has 16 apps lacking SCIM automation.
+
+That creates $192K-$341K in annual hidden costs.
+
+Stitchflow at <$5K per app = <$80K for all 16.
+
+Less than half the cost. Zero manual work.</p>
+                </div>
+            </div>
+
+            <!-- Week 5: Feb 23 -->
+            <div class="week-divider">Week 5: Feb 23</div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #19 <span class="visual-type">Pie/Venn</span></span>
+                    <span class="post-date">Feb 23</span>
+                </div>
+                <div class="post-title">The 70/30 Split</div>
+                <img src="../from_figma/02.02.2026/feb 23.png" alt="The 70/30 Split" class="post-image">
+                <div class="post-caption">
+                    <p>The 70/30 Split
+
+Your IdP handles about 70% of your apps - the ones with native SCIM on affordable tiers.
+
+The other 30%? That's where Stitchflow lives.
+
+We close the last mile of identity automation. Where your IdP stops, we start.</p>
+                </div>
+            </div>
+
+            <!-- Week 6: Feb 27 - Mar 1 -->
+            <div class="week-divider">Week 6: Feb 27 - Mar 1</div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #20 <span class="visual-type">Integration icons</span></span>
+                    <span class="post-date">Feb 27</span>
+                </div>
+                <div class="post-title">Works With Your Existing IdP</div>
+                <img src="../from_figma/02.02.2026/feb 27.png" alt="Works With Your Existing IdP" class="post-image">
+                <div class="post-caption">
+                    <p>Works With Your Existing IdP
+
+Stitchflow works with Okta, Entra, or Google Workspace.
+
+You assign users and groups in your IdP. We sync them to apps that don't support SCIM.
+
+Same workflow you already use. Extended to the apps that were left behind.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #21 <span class="visual-type">Price ladder</span></span>
+                    <span class="post-date">Feb 28</span>
+                </div>
+                <div class="post-title">Less Than $5K Per App</div>
+                <img src="../from_figma/02.02.2026/feb 28.png" alt="Less Than $5K Per App" class="post-image">
+                <div class="post-caption">
+                    <p>Less Than $5K Per App
+
+Manual management: $12K/app/year
+Enterprise upgrades: 2-5x your current plan
+Stitchflow: <$5K/app/year
+
+60% cheaper than the operational cost you're already paying.
+
+Flat pricing regardless of team size.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #22 <span class="visual-type">3-option table</span></span>
+                    <span class="post-date">Mar 1</span>
+                </div>
+                <div class="post-title">The Math</div>
+                <img src="../from_figma/02.02.2026/mar 1.png" alt="The Math" class="post-image">
+                <div class="post-caption">
+                    <p>The Math
+
+Approach: Annual Cost
+Pay SCIM Tax: $700K+ (8 apps)
+Stay Manual: $192K+ (16 apps)
+Stitchflow: <$80K (16 apps)
+
+That's not a software decision. It's arithmetic.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

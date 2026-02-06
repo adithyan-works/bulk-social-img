@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jay's LinkedIn Single Image Posts - Review</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+            color: #2d201d;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+        }
+        .post-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+            gap: 30px;
+        }
+        .post-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .post-header {
+            background: #2d201d;
+            color: white;
+            padding: 12px 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .post-number {
+            font-weight: bold;
+            font-size: 18px;
+        }
+        .post-date {
+            font-size: 14px;
+            opacity: 0.8;
+        }
+        .post-image {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .post-caption {
+            padding: 16px;
+            font-size: 14px;
+            color: #444;
+            max-height: 200px;
+            overflow-y: auto;
+            background: #fafafa;
+            border-top: 1px solid #eee;
+        }
+        .post-caption p {
+            white-space: pre-wrap;
+        }
+        .week-divider {
+            grid-column: 1 / -1;
+            background: #72a5cf;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .variant-tag {
+            background: #eb6548;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            margin-left: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Jay's LinkedIn Posts - Single Images</h1>
+        <p class="subtitle">28 single-image posts for review (excludes carousels: #7, #12, #14, #20, #25, #26, #29, #36)</p>
+
+        <div class="post-grid">
+            <!-- Week 1 -->
+            <div class="week-divider">Week 1: Jan 20-26</div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #1</span>
+                    <span class="post-date">Jan 20</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post01_scim-markup_Jan20.png" alt="Post 1" class="post-image">
+                <div class="post-caption">
+                    <p>We've been compiling pricing data on SCIM across a bunch of apps and the multipliers over the non-SCIM plans are wild.
+
+5.2x more per seat if you want SCIM in GitHub. 4x in HubSpot. 3.5x in Figma.
+
+I mean this protocol has existed since 2011. It's not expensive to build or maintain. The markup is pure margin for the app vendors.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #2</span>
+                    <span class="post-date">Jan 21</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post02_snyk-checklist_Jan21.png" alt="Post 2" class="post-image">
+                <div class="post-caption">
+                    <p>Snyk is a security scanning tool. Scans your code for vulnerabilities.
+
+Snyk has no SCIM. You can't automate who has access to your security scanner.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #3</span>
+                    <span class="post-date">Jan 22</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post03_8-out-of-552_Jan22.png" alt="Post 3" class="post-image">
+                <div class="post-caption">
+                    <p>Been building a database of SCIM pricing. Up to 552 apps. So far only 8 include SCIM on their base tier. Eight.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #4</span>
+                    <span class="post-date">Jan 23</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post04_scim-breakdown_Jan23.png" alt="Post 4" class="post-image">
+                <div class="post-caption">
+                    <p>We've been building a database of which apps support SCIM, what tier you need, what the catches are.
+
+The pattern so far: 55% of apps have no SCIM at any price. Never built it. 43% have it but lock it behind enterprise tiers. The apps that just include it by default? Single digits.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #5</span>
+                    <span class="post-date">Jan 24</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post05_slack-lockin_Jan24.png" alt="Post 5" class="post-image">
+                <div class="post-caption">
+                    <p>Slack won't ever let you downgrade from Enterprise Grid. Once you upgrade for SCIM, you're locked in permanently.
+
+I'd be nervous about lock-in on one hand and budget/security on the other.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #6</span>
+                    <span class="post-date">Jan 25</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post06_ai-tools_Jan25.png" alt="Post 6" class="post-image">
+                <div class="post-caption">
+                    <p>Every sales rep at AI coding tool companies like Claude/Anthropic and Cursor must be thrilled right now. Engg teams are adopting these faster than any category in history.
+
+At some point, someone in IT is going to ask "wait, who has access to this thing that sees all our source code?" And the answer is going to be "upgrade to Enterprise for SCIM."
+
+That's $40/user/month additional just to turn on SCIM in Claude.</p>
+                </div>
+            </div>
+
+            <!-- Week 2 -->
+            <div class="week-divider">Week 2: Jan 27 - Feb 2</div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #8</span>
+                    <span class="post-date">Jan 27</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post08_finance-ledger_Jan27.png" alt="Post 8" class="post-image">
+                <div class="post-caption">
+                    <p>Easily the most ironic category of tools that lack SCIM: finance apps.
+
+QuickBooks is the most widely used accounting software in America. No SAML. No SCIM. You authenticate with Google OAuth or email/password.
+
+Xero, FreshBooks, Bill.com - same story. The apps with access to your bank accounts all require manual user management.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #9</span>
+                    <span class="post-date">Jan 28</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post09_scim-15-years_Jan28.png" alt="Post 9" class="post-image">
+                <div class="post-caption">
+                    <p>SCIM has existed since 2011. 15 years. It's not new technology. It's not hard to build.
+
+It's withheld as a vendor tactic.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #10</span>
+                    <span class="post-date">Jan 29</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post10_12k-per-app_Jan29.png" alt="Post 10" class="post-image">
+                <div class="post-caption">
+                    <p>We quantified exactly how much manual app management costs companies. About $12K per app per year, at a 500-person company.
+
+This is from orphaned licenses, investigating compliance gaps, and all the IT labor.
+
+101 hours of IT time per app. 7 orphaned accounts on average. 12 unused licenses. Multiply by however many apps you have.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #11</span>
+                    <span class="post-date">Jan 30</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post11_adp-orphaned_Jan30.png" alt="Post 11" class="post-image">
+                <div class="post-caption">
+                    <p>ADP serves 1 in 6 American workers. No SCIM.
+
+In our data, ADP environments have the highest orphan rate - 52 accounts that should've been deprovisioned per 500 employees.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #13</span>
+                    <span class="post-date">Feb 1</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post13_github-emu_Feb01.png" alt="Post 13" class="post-image">
+                <div class="post-caption">
+                    <p>Heads up that GitHub won't let you add SCIM to an existing Enterprise account. You need to set up EMU (Enterprise Managed Users) from day one or rebuild everything.
+
+GitHub's "SCIM" on standard Enterprise orgs doesn't actually provision users. It sends email invites. That's it.
+
+Real SCIM requires EMU, which is a whole migration.</p>
+                </div>
+            </div>
+
+            <!-- Week 3 -->
+            <div class="week-divider">Week 3: Feb 3-9</div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #15</span>
+                    <span class="post-date">Feb 3</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post15_database-launch_Feb03.png" alt="Post 15" class="post-image">
+                <div class="post-caption">
+                    <p>We just published the SCIM Gap Database. 552 apps analyzed. 98.7% block automated provisioning.
+
+55% have no SCIM at any price. 43% lock it behind enterprise tiers. Only 8 apps include it on their base tier.
+
+Search any app. See exactly what you're dealing with. Free to use.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #16</span>
+                    <span class="post-date">Feb 4</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post16_database-reminder_Feb04.png" alt="Post 16" class="post-image">
+                <div class="post-caption">
+                    <p>552 apps. 98.7% block automated provisioning. The SCIM Gap Database is live.
+
+Search any app. See if it has SCIM, what tier, what catches.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #17</span>
+                    <span class="post-date">Feb 5</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post17_salesforce-7x_Feb05.png" alt="Post 17" class="post-image">
+                <div class="post-caption">
+                    <p>Salesforce Starter: $25/user/month.
+Salesforce Enterprise (for SCIM): $175/user/month.
+
+7x increase. $180,000 more per year for a 100-person team just to automate who has access to your CRM.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #18</span>
+                    <span class="post-date">Feb 6</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post18_paypal-irreversible_Feb06.png" alt="Post 18" class="post-image">
+                <div class="post-caption">
+                    <p>PayPal's SCIM is irreversible. Enable it and you can never go back to manual user management.
+
+You also can't create or delete groups via SCIM - only update existing ones. And you have to pre-convert all non-SSO users before enabling.
+
+Most lock-in is gradual. This one is explicit.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #19</span>
+                    <span class="post-date">Feb 7</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post19_quickbooks-outdated_Feb07.png" alt="Post 19" class="post-image">
+                <div class="post-caption">
+                    <p>QuickBooks handles sensitive financial data for millions of businesses. Most popular accounting software in America.
+
+No SAML. No SCIM. In 2026. After years of customer requests. Your only option is Google OAuth or email/password.</p>
+                </div>
+            </div>
+
+            <!-- Week 4 -->
+            <div class="week-divider">Week 4: Feb 9-15</div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #21</span>
+                    <span class="post-date">Feb 9</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post21_hubspot-tier-trap_Feb09.png" alt="Post 21" class="post-image">
+                <div class="post-caption">
+                    <p>HubSpot pricing is strange. They put SCIM on their Professional plan which is 6x(!) their Starter plan. But get this - no SSO on this plan. For SSO, you need to go to the Enterprise plan which is another 1.5x bump. Weird.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #22</span>
+                    <span class="post-date">Feb 10</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post22_proofpoint-mailbox_Feb10.png" alt="Post 22" class="post-image">
+                <div class="post-caption">
+                    <p>Proofpoint sells email security - protection against phishing, malware, account compromise.
+
+Proofpoint has no SCIM. When someone leaves, their access to your email security platform is removed manually.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #23</span>
+                    <span class="post-date">Feb 11</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post23_pain-scale_Feb11.png" alt="Post 23" class="post-image">
+                <div class="post-caption">
+                    <p>Did a deep dive on the most painful apps to provision manually:
+
+SAP S/4HANA: 10/10 on the scale of pain. 2-4 hours per user.
+Workday: 9.5/10. 45-60 minutes. The activation trap.
+Epic: 9.2/10. 1-2 hours. Requires certification training in Verona, Wisconsin.
+Salesforce: 8.5/10. 15-30 minutes. Hours if custom roles.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #24</span>
+                    <span class="post-date">Feb 12</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post24_adobe-okta-puzzle_Feb12.png" alt="Post 24" class="post-image">
+                <div class="post-caption">
+                    <p>Adobe supports SSO with Okta. But not SCIM.
+
+SCIM works with Microsoft Entra ID and Google Workspace. If you standardized on Okta - the most common enterprise IdP - you get authentication but not provisioning.
+
+Thousands of community requests over years. Still waiting.</p>
+                </div>
+            </div>
+
+            <!-- Week 5 -->
+            <div class="week-divider">Week 5: Feb 15-21</div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #27</span>
+                    <span class="post-date">Feb 15</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post27_ringcentral-prebuy_Feb15.png" alt="Post 27" class="post-image">
+                <div class="post-caption">
+                    <p>RingCentral's SCIM fails if you don't have pre-purchased licenses sitting unused.
+
+So you can't actually automate provisioning. You have to manually buy licenses first, then SCIM assigns them. More manual than automated.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #28</span>
+                    <span class="post-date">Feb 16</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post28_malwarebytes-noscim_Feb16.png" alt="Post 28" class="post-image">
+                <div class="post-caption">
+                    <p>Malwarebytes is endpoint protection. Security software.
+
+No SCIM. Users get created via JIT on first login, but deprovisioning is entirely manual. Your endpoint security requires manual user management.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #30</span>
+                    <span class="post-date">Feb 18</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post30_perplexity-16x_Feb18.png" alt="Post 30" class="post-image">
+                <div class="post-caption">
+                    <p>Perplexity Pro: $20/month.
+Perplexity Business (50+ users): $40/month.
+Perplexity Enterprise Max: $325/month.
+
+Teams under 50 who need SCIM? No option. You either hit 50 users or pay $3,250/year for Enterprise Max.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #31</span>
+                    <span class="post-date">Feb 19</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post31_linear-20x_Feb19.png" alt="Post 31" class="post-image">
+                <div class="post-caption">
+                    <p>Even Linear does it.
+
+Linear Business: $9.60/user/year.
+Linear Enterprise (for SCIM): ~$192-240/user/year.
+
+20x increase. And you can't see Enterprise pricing on their website - you have to call sales.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #32</span>
+                    <span class="post-date">Feb 20</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post32_vendor-strategy_Feb20.png" alt="Post 32" class="post-image">
+                <div class="post-caption">
+                    <p>It's not technical. SCIM is a 15-year-old standard. Any team that can build SSO can build SCIM in a few weeks.
+
+It's segmentation.
+
+Free and mid-tier plans are for individuals who don't care about provisioning. Enterprise plans are for companies with IT departments who do.
+
+SCIM is the perfect feature to draw that line. It costs nothing to withhold. It creates obvious pain at scale. It gives sales a reason to call.</p>
+                </div>
+            </div>
+
+            <!-- Week 6 -->
+            <div class="week-divider">Week 6: Feb 21-25</div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #33 <span class="variant-tag">v1</span></span>
+                    <span class="post-date">Feb 21</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post33_gusto-calendar_v1_Feb21.png" alt="Post 33 v1" class="post-image">
+                <div class="post-caption">
+                    <p>Gusto knows exactly when people join and leave - it's an HR system.
+
+JIT provisioning creates users on first login. But deprovisioning? Manual. The system that knows when people leave won't act on it.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #33 <span class="variant-tag">v2</span></span>
+                    <span class="post-date">Feb 21</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post33_gusto-disconnect_v2_Feb21.png" alt="Post 33 v2" class="post-image">
+                <div class="post-caption">
+                    <p>Gusto knows exactly when people join and leave - it's an HR system.
+
+JIT provisioning creates users on first login. But deprovisioning? Manual. The system that knows when people leave won't act on it.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #34</span>
+                    <span class="post-date">Feb 22</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post34_okta-gap_Feb22.png" alt="Post 34" class="post-image">
+                <div class="post-caption">
+                    <p>We looked at orgs with Okta fully deployed. Average: 422 identity gaps.
+
+That's 422 places where offboarding is manual. Where access reviews need spreadsheets. Where the "single source of truth" isn't.
+
+Okta handles authentication. Lifecycle management across your whole stack? That's a different problem.</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #35</span>
+                    <span class="post-date">Feb 23</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post35_ahrefs-6x_Feb23.png" alt="Post 35" class="post-image">
+                <div class="post-caption">
+                    <p>Ahrefs Advanced: $208/month.
+Ahrefs Enterprise (for SCIM): $1,249/month.
+
+6x jump. $15,000/year for an SEO tool just to automate user provisioning.
+
+Even then, workspace owners retain email/password backdoors despite "SSO-only mode."</p>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="post-number">Post #37</span>
+                    <span class="post-date">Feb 25</span>
+                </div>
+                <img src="bulk-social-img/generated_images/Post37_job-posting_Feb25.png" alt="Post 37" class="post-image">
+                <div class="post-caption">
+                    <p>"We ran the numbers on upgrading to Enterprise. For what we'd pay in a year, we could hire a part-time IT person." - Infrastructure Lead, IT Slack group
+
+This is the math IT teams are doing. And often, hiring wins.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

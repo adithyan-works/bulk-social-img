@@ -93,6 +93,50 @@ Before generating content, always thoroughly read these repos:
 
 ---
 
+## Format Diversity Rules (CRITICAL - January 2026)
+
+**The #1 content generation mistake: Every post using the same structure.**
+
+### Banned Repetitive Openers
+
+NEVER start posts with these patterns:
+- "A pattern I keep seeing..."
+- "A number that keeps coming up..."
+- "A theme in my conversations..."
+- "Something I've noticed..."
+- "A recurring theme..."
+- "A question that comes up..."
+- "Heard this on a call..."
+- "Every IT team I talk to..."
+- Any variation of "I keep hearing/seeing/noticing X"
+
+### Required Format Mix (for any batch of 6+ posts)
+
+Each batch MUST include multiple formats:
+
+1. **Provocative Question** - Start with a question that challenges assumptions
+2. **Hot Take / Unpopular Opinion** - Make a bold claim, then back it up
+3. **Myth Busting** - "Everyone thinks X. Actually, Y."
+4. **Data Bomb** - Drop a stat. Let it sit. No explanation.
+5. **Story (Vivid)** - Start in action, not "I talked to someone who..."
+6. **Direct Challenge** - Challenge the reader directly
+7. **Comparison/Contrast** - Side-by-side reality check
+8. **Industry Observation** - Zoom out to the ecosystem
+
+### Distribution for 18-post batch
+
+- 3 Provocative Questions
+- 3 Data Bombs
+- 3 Myth Busters
+- 3 Hot Takes
+- 2 Direct Challenges
+- 2 Stories (vivid, no "I heard" framing)
+- 2 Industry Observations
+
+**If every post sounds like "field reporter observing patterns from calls," the content has failed.**
+
+---
+
 ## Platform Rules (Updated January 2026)
 
 ### LinkedIn
@@ -332,6 +376,37 @@ LinkedIn VP stated goal is making pods "entirely ineffective" (November 2025)
 - **70/30 split:** IdP handles 70%, Stitchflow handles 30% (not 80/20)
 - **Community quotes:** Use the actual quotes from community-feedback.md - they're gold
 - **Worst case stats:** $1.34M exposure, 1,008 identity gaps, 8,895 IT hours/year (retail company)
+
+### January 2026 (Format Diversity Fix)
+- **The #1 content mistake:** Every post using the same "field reporter" structure (e.g., "A pattern I keep seeing...", "Heard this on a call...")
+- **Banned openers:** Never start posts with "A pattern I keep seeing", "A number that keeps coming up", "A theme in my conversations", etc.
+- **Required format mix:** For any batch of 6+ posts, use multiple formats:
+  - Provocative Questions (challenge assumptions)
+  - Hot Takes / Unpopular Opinions (bold claims)
+  - Myth Busters (everyone thinks X, actually Y)
+  - Data Bombs (drop a stat, let it sit)
+  - Stories (vivid, start in action, no "I heard on a call")
+  - Direct Challenges (challenge the reader)
+  - Comparison/Contrast (side-by-side reality check)
+  - Industry Observations (zoom out to ecosystem)
+- **Distribution for 18 posts:** 3 questions, 3 data bombs, 3 myth busters, 3 hot takes, 2 challenges, 2 stories, 2 observations
+- **Updated personality files:** jayanth.md and valli.md now have Format Diversity Rules (CRITICAL) section
+
+### Post Approval Workflow (IMPORTANT)
+When posts in `content/drafts/` are approved or updated:
+1. **Regenerate CSVs** - Run the export-csv script for each changed file
+2. **Commit BOTH** - The markdown file AND the CSV in `TO_SCHEDULE/`
+3. **Push to GitHub** - Both files go to the repo
+4. **Upload to Buffer** - Use Buffer's Bulk Upload feature
+
+Example commands:
+```bash
+cd buffer
+npm run export-csv -- --file ../content/drafts/jayanth-linkedin-6-weeks.md \
+  -o ../TO_SCHEDULE/jayanth-linkedin.csv --start-date 2026-01-30 --time 09:30
+npm run export-csv -- --file ../content/drafts/valli-linkedin-6-weeks.md \
+  -o ../TO_SCHEDULE/valli-linkedin.csv --start-date 2026-01-30 --time 10:30
+```
 
 ---
 
