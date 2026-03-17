@@ -152,8 +152,10 @@ function register(app, options = {}) {
     // Debug: log ALL incoming messages
     console.log(`[MSG] Channel: ${message.channel}, Subtype: ${message.subtype || 'none'}, Text: ${(message.text || '').substring(0, 50)}...`);
 
-    // Skip bot messages, edits, and deletions
-    if (message.subtype) {
+    // Skip edits, deletions, and other non-content subtypes
+    // BUT allow bot_message (Zap posts come through as bot messages)
+    const skipSubtypes = ['message_changed', 'message_deleted', 'channel_join', 'channel_leave', 'file_share'];
+    if (message.subtype && skipSubtypes.includes(message.subtype)) {
       console.log(`[MSG] Skipping - has subtype: ${message.subtype}`);
       return;
     }

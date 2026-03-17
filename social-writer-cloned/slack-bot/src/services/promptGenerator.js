@@ -290,6 +290,7 @@ async function generateBatchPrompts({ postContent, platform, authorName, comment
   const prompts = new Map();
 
   if (!apiKey || commenters.length === 0) {
+    console.log('[PromptGenerator] Using FALLBACK prompts (no API key or no commenters)');
     // Fallback to individual prompts
     for (const commenter of commenters) {
       prompts.set(commenter.slack_id, getFallbackPrompt(commenter.role, platform));
@@ -364,8 +365,8 @@ Format as:
       const trimmed = line.trim();
       if (!trimmed) continue;
 
-      // Check if this is a person header
-      const personMatch = trimmed.match(/^([A-Za-z]+):/);
+      // Check if this is a person header (handles "Jay:" or "Jay (CEO):" formats)
+      const personMatch = trimmed.match(/^([A-Za-z]+)(?:\s*\([^)]+\))?:/);
       if (personMatch) {
         // Save previous person's comments
         if (currentPerson) {

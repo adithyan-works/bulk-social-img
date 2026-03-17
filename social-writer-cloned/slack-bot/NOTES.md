@@ -860,3 +860,91 @@ echo "Kolkata: $(TZ=Asia/Kolkata date '+%H:%M')"
 # If 10:00-23:00, India team is available (all 17 members)
 # If 23:00-10:00, quiet hours - no one available
 ```
+
+---
+
+## Session: February 2, 2026
+
+### Bug Fixed: Bot Not Processing Zap Messages
+
+**Problem:** Bot was running on Railway but never sent DMs. Posts were going out but no notifications.
+
+**Investigation:**
+1. Checked Railway logs - bot was online and receiving messages
+2. Every message showed: `[MSG] Skipping - has subtype: bot_message`
+3. Root cause: Zapier posts to Slack as `bot_message` subtype, but code was filtering ALL subtypes
+
+**The Bug (src/listeners/messages.js):**
+```javascript
+// This filtered out ALL messages with any subtype - including Zap posts
+if (message.subtype) {
+  console.log(`[MSG] Skipping - has subtype: ${message.subtype}`);
+  return;
+}
+```
+
+**The Fix:**
+```javascript
+// Only skip specific subtypes, allow bot_message through
+const skipSubtypes = ['message_changed', 'message_deleted', 'channel_join', 'channel_leave', 'file_share'];
+if (message.subtype && skipSubtypes.includes(message.subtype)) {
+  console.log(`[MSG] Skipping - has subtype: ${message.subtype}`);
+  return;
+}
+```
+
+**Commit:** `d015141` - "Fix: Allow bot_message subtype for Zap posts"
+
+**Skill Extracted:** `slack-bot-message-subtype-filtering` - Documents this pattern for future Slack bots that need to react to Zapier/webhook messages.
+
+### Bug #2 Fixed: Comment Generation Using Fallback Instead of API
+
+**Problem:** Comments were generic (same CEO fallback prompts) instead of relating to the actual post content.
+
+**Investigation:**
+1. API key was set and working
+2. API was returning good, relevant comments
+3. But final result was still fallback prompts
+
+**The Bug (src/services/promptGenerator.js line 375):**
+```javascript
+// Regex only matched "Jay:" format
+const personMatch = trimmed.match(/^([A-Za-z]+):/);
+
+// But Claude API returns "Jay (CEO):" format - didn't match!
+```
+
+**The Fix:**
+```javascript
+// Updated regex to handle optional (role) suffix
+const personMatch = trimmed.match(/^([A-Za-z]+)(?:\s*\([^)]+\))?:/);
+```
+
+**Commit:** `db9c3a3` - "Fix: Regex to parse API response with role in header"
+
+**Verified:** Now generates relevant comments about the actual post content (JIT/offboarding).
+
+### Current Status
+
+- **Fix deployed to Railway** via GitHub push (auto-deploy)
+- **Waiting for verification** - Next Zap post should trigger DM to Jay
+- **Still in TEST_USER_ONLY mode** - Only Jay receives DMs until verified working
+
+### Next Steps
+
+1. **Wait for next Zap post** to confirm fix works
+2. **Verify DM received** with comment suggestions
+3. **If working:** Remove `TEST_USER_ONLY` env var from Railway → Full team go-live
+4. **Monitor** first few real boosts with full team
+
+### Go-Live Checklist (Updated)
+
+- [x] Bot deployed on Railway 24/7
+- [x] Full knowledge base (17 files, 207KB)
+- [x] DRY_RUN=false (real DMs)
+- [x] TEST_USER_ONLY=Jay (safe testing)
+- [x] **Fixed bot_message subtype filtering** (Feb 2)
+- [x] **Fixed comment parsing regex** (Feb 2) - API returns "Jay (CEO):" not "Jay:"
+- [ ] **Verify both fixes work** (waiting for next Zap post)
+- [ ] Give team a heads up
+- [ ] Delete TEST_USER_ONLY in Railway → Full team go-live
